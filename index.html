@@ -211,6 +211,24 @@ figure{position:static;float:right;width:43%;margin:0 0 10pt 14pt}.scan{box-shad
 h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=true]{box-shadow:none}
 }
 
+
+.date-notes{border-block-end:1px solid var(--line);margin:-7px 0 22px;padding-bottom:15px;font-size:16px;color:var(--soft)}
+.dateline p{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;line-height:1.65}
+.dateline p[lang=en]{font:16px/1.5 Georgia,serif;margin-top:5px}
+.dateline b{white-space:nowrap;font-weight:600;color:var(--red);font-size:.94em}
+.dateline+.dateline{border-top:1px dashed var(--line);margin-top:13px;padding-top:13px}
+#tree-en{margin-top:42px;scroll-margin-top:var(--nav);padding-top:12px}
+#tree-en h2{font:normal clamp(26px,2.2vw,34px)/1.25 Georgia,serif}
+#tree-en small{font:italic 17px Georgia,serif}
+#tree-en aside,.intro [lang=en]{font:16px/1.6 Georgia,serif}
+#tree-en strong{color:var(--blue);font-size:1.09em}
+.generation{display:inline-block;width:100%;padding-inline-start:1.65em;text-indent:-1.65em;padding-block:5px;break-inside:avoid}
+.tree-jump{display:block;width:fit-content;color:var(--red);font:bold 16px/1.6 Georgia,serif;text-underline-offset:4px;margin:0 auto 22px 0}
+.intro .dating{margin-top:15px;padding-top:14px;border-top:1px solid var(--line)}
+.intro [lang=en]{margin-top:12px}
+.help{max-height:85svh}
+@media(max-width:620px){.date-notes{margin-top:0}.dateline p,.dateline p[lang=en]{font-size:15px}.dateline p[lang=en]{margin-top:8px}}
+@media print{.date-notes,.dateline p[lang=en]{font-size:10pt}.tree-jump{display:none}#tree-en{break-before:page}}
 </style></head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -236,13 +254,16 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 <a href="#top" aria-label="بازگشت به بالا" title="بازگشت به بالا"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></div>
 </div></nav>
 <dialog class="help" aria-labelledby="help-heading"><header><h2 id="help-heading">راهنمای خواندن</h2><button onclick="this.closest('dialog').close()" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header><div class="intro"><p>۴۳ تصویر از میان ۷۴ فایل · نسخهٔ وب</p>
-<p><span class="guess">[واژه؟]</span> خوانش احتمالی را نشان می‌دهد و <span class="gap">[ناخوانا]</span> جای یک یا چند واژهٔ خوانده‌نشده است. نام‌ها، تاریخ‌ها و رقم‌ها را با تصویر بسنجید.</p></div></dialog>
+<p><span class="guess">[واژه؟]</span> خوانش احتمالی را نشان می‌دهد و <span class="gap">[ناخوانا]</span> جای یک یا چند واژهٔ خوانده‌نشده است. نام‌ها، تاریخ‌ها و رقم‌ها را با تصویر بسنجید.</p><p class="dating" lang="fa">قدمت‌ها تقریبی‌اند و از اختلاف سال نگارش و سال <span data-asof>۲۰۲۶</span> میلادی به‌دست آمده‌اند. تاریخ‌های قمری بر پایهٔ رؤیت ماه ممکن است یک روز تفاوت داشته باشند. اگر سال روشن نیست، قدمت را نامشخص نوشته‌ایم. تاریخ پاکت از روی نوشتهٔ روی آن و مهر پست حدس زده شده است.</p>
+<p lang="en" dir="ltr">Ages are estimates based on the difference between the Gregorian year of writing and <span data-asof>2026</span>. AH denotes the lunar Hijri calendar and SH the Iranian solar calendar. Lunar dates can vary by a day. When the year is missing, the age is unknown. The tentative envelope date combines the handwriting and the postmark.</p></div></dialog>
 <dialog class="gallery" aria-labelledby="gallery-heading"><header><h2 id="gallery-heading">نگارخانه</h2><button onclick="this.closest('dialog').close()" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header><div class="tiles"></div></dialog>
 <main class="wrap"><div id="empty" hidden><p>چیزی با این عبارت پیدا نشد.</p><button class="primary" id="clear">نمایش همه</button></div><article id="p9" data-files="9" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی یادداشت باباعلی برای مهران" type="button"><img alt="یادداشت باباعلی برای مهران" width="1125" height="1600" decoding="async" data-id="9"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image8.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۱</small><h2>یادداشت باباعلی برای مهران</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>۱۹ اردیبهشت ۱۳۶۸ شمسی · ۹ مهٔ ۱۹۸۹</span> <b data-start="1989" data-end="1989">حدود ۳۷ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>19 Ordibehesht 1368 SH · 9 May 1989</span> <b data-start="1989" data-end="1989">About 37 years ago</b></p></div></div>
   <div class="text">به نام خدا
 خط‌هایی که در این آلبوم ملاحظه می‌فرمایید خط دو نفر از عموهایم به نام آقایان میرزا ابراهیم برومند متخلص به کاتب، مدیر مدرسهٔ صداقت اردبیل و کربلائی عزیزعلی خرّم، خواروبارفروش محلهٔ ملاهادی اردبیل می‌باشد که بین هشتاد تا نود سال قبل نوشته شده و من آن‌ها را در این آلبوم قرار داده و در شب سالگرد تولد نوهٔ عزیزم آقای مهران مظفری که مشتاق خط و خط‌نویسی است به عنوان یادگار به ایشان تقدیم نمودم. باشد که سالیان دراز هر وقت آن‌ها را دید یادی هم از باباعلی‌اش بکند.
 
@@ -276,6 +297,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image0-3.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۲</small><h2>شجره‌نامهٔ علی اختریان</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>تاریخ نگارش · ۱۴۱۴ قمری · ۱۹۹۳ تا ۱۹۹۴ میلادی</span> <b data-start="1993" data-end="1994">حدود ۳۲ تا ۳۳ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Written in 1414 AH · 1993–1994</span> <b data-start="1993" data-end="1994">About 32–33 years ago</b></p></div></div><a class="tree-jump" href="#tree-en" lang="en" dir="ltr">Read the family tree in English ↓</a>
   <div class="text">شجره‌نامهٔ اصل و نسب اینجانب علی اختریان که به سلاطین صفوی مربوط می‌شود
 «جدّ بزرگوارمان شیخ صفی‌الدین اردبیلی بوده است»
 
@@ -299,13 +322,48 @@ Ali Akhtarian
 ۱۵ ـ خدیجه، فرزند محمدحسین
 ۱۶ ـ علی، فرزند خدیجه اختریان
 ۱۷ ـ پوراندخت، فرزند علی
-به تاریخ ۱۴۱۴ هجری قمری</div><aside>تاریخ‌ها و نسبت‌ها از روی دست‌نوشته نقل شده‌اند و جداگانه بررسی نشده‌اند. نشانه‌های تکرار جدول با واژه‌های مربوط جایگزین شده‌اند.</aside></div>
+به تاریخ ۱۴۱۴ هجری قمری</div><aside>تاریخ‌ها و نسبت‌ها از روی دست‌نوشته نقل شده‌اند و جداگانه بررسی نشده‌اند. نشانه‌های تکرار جدول با واژه‌های مربوط جایگزین شده‌اند.</aside>
+<section id="tree-en" dir="ltr" lang="en" aria-labelledby="tree-title" tabindex="-1">
+<header><div><small>Family keepsakes · 02</small><h2 id="tree-title">Ali Akhtarian’s family tree</h2></div><button type="button" class="copy" aria-label="Copy English family tree"><svg aria-hidden="true"><use href="#copy"/></svg>Copy</button></header>
+<div class="translation">This is my family tree. I, Ali Akhtarian, trace my ancestry to the Safavid rulers.
+“Our honoured ancestor was Sheikh Safi al-Din of Ardabil.”
+
+<strong>The Safavid rulers</strong>
+Reign dates are given in lunar Hijri years (AH).
+
+<span class="generation">1. Shah Ismail I reigned from 905 to 930 AH.</span>
+<span class="generation">2. Shah Tahmasp I, son of Shah Ismail I, 930–984.</span>
+<span class="generation">3. Shah Ismail II, son of Shah Tahmasp I, 984–985.</span>
+<span class="generation">4. Shah Sultan Mohammad Khodabandeh, son of Shah Ismail II, 985–986.</span>
+<span class="generation">5. Shah Abbas I, son of Shah Sultan Mohammad Khodabandeh, 986–1038.</span>
+<span class="generation">6. Shah Safi, son of Safi Mirza and grandson of Shah Abbas I, 1038–1052.</span>
+<span class="generation">7. Shah Abbas II, son of Shah Safi, 1052–1077.</span>
+<span class="generation">8. Shah Soleiman, son of Shah Abbas II, 1077–1105.</span>
+<span class="generation">9. Shah Sultan Hossein, son of Shah Soleiman, 1105–1135.</span>
+<span class="generation">10. Shah Tahmasp II, son of Shah Sultan Hossein, 1135–1144.</span>
+<span class="generation">11. Shah Abbas III, son of Shah Tahmasp II, 1144–1148.</span>
+
+Here the Safavid dynasty came to an end after 243 years of rule in Iran.
+
+<strong>The generations that followed</strong>
+
+<span class="generation">12. Mirza Bakhsh Ali, son of Shah Abbas III.</span>
+<span class="generation">13. Mehdi Shah, son of Mirza Bakhsh Ali.</span>
+<span class="generation">14. Mohammad Hossein, son of Mehdi Shah.</span>
+<span class="generation">15. Khadijeh, daughter of Mohammad Hossein.</span>
+<span class="generation">16. Ali, son of Khadijeh Akhtarian.</span>
+<span class="generation">17. Pourandokht, daughter of Ali.</span>
+
+Dated 1414 AH.</div>
+<aside>The dates and family relationships in this translation follow Ali Akhtarian’s handwritten account. They have not been independently verified. Repeated terms marked with ditto signs in the handwritten table are written out here.</aside></section></div>
  </article>
 <article id="p6" data-files="39" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی روی پاکت پستی" type="button"><img alt="روی پاکت پستی" width="1649" height="2350" decoding="async" data-id="39"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image5(2).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۳</small><h2>روی پاکت پستی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>روی پاکت · احتمالاً ۱۴ آبان ۱۳۲۱ شمسی · ۵ نوامبر ۱۹۴۲</span> <b data-start="1942" data-end="1942">حدود ۸۴ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Envelope · Possibly 14 Aban 1321 SH · 5 November 1942</span> <b data-start="1942" data-end="1942">About 84 years ago</b></p></div></div>
   <div class="text">۱۴ / ۸ / <span class="guess">[۲۱؟]</span>     شاهی
 کنسروسازی شاهی، به دست علی اختریان برسد
 فرستنده از آستارا، مشهدی محمد اختریان</div><aside>بخشی از تاریخ زیر سوراخ پاکت و پایان نام فرستنده در لبهٔ پاکت است. در یادداشت آغاز آلبوم، علی اختریان خط روی پاکت را به پدرش، مشهدی محمد اختریان، نسبت داده است.</aside></div>
@@ -315,6 +373,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image4(2).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۴</small><h2>تمبرها و مهرهای پست</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>مهر آستارا · احتمالاً ۱۴ آبان ۱۳۲۱ شمسی · ۵ نوامبر ۱۹۴۲</span> <b data-start="1942" data-end="1942">حدود ۸۴ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Astara postmark · Possibly 14 Aban 1321 SH · 5 November 1942</span> <b data-start="1942" data-end="1942">About 84 years ago</b></p></div></div>
   <div class="text">پست ایران
 ۱۰ دینار
 آستارا</div><aside>پشت پاکت با پنج تمبر یکسان. تاریخ مهرهای پست روشن نیست.</aside></div>
@@ -486,6 +546,10 @@ Ali Akhtarian
   <figcaption><bdi class="only">image15(1).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۱</small><h2>دو نامه با نوشته‌های حاشیه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ راست · جمادی‌الاول ۱۳۱۶ قمری · سپتامبر تا اکتبر ۱۸۹۸</span> <b data-start="1898" data-end="1898">حدود ۱۲۸ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Right page · Jumada I 1316 AH · September–October 1898</span> <b data-start="1898" data-end="1898">About 128 years ago</b></p></div>
+<div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · ۱۷ شعبان ۱۳۱۸ قمری · دسامبر ۱۹۰۰</span> <b data-start="1900" data-end="1900">حدود ۱۲۶ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Left page · 17 Shaʿban 1318 AH · December 1900</span> <b data-start="1900" data-end="1900">About 126 years ago</b></p></div></div>
   <div class="text">برگ راست
 اردبیل
 <span class="gap">[ناخوانا]</span> به <span class="gap">[ناخوانا]</span> تاجر <span class="gap">[ناخوانا]</span> محترم
@@ -524,6 +588,10 @@ Ali Akhtarian
   <figcaption><bdi class="only">image0(1).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۲</small><h2>نامهٔ ماه محرم</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ راست · ۱۷ محرم · سال خوانا نیست و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Right page · 17 Muharram · Year illegible, age unknown.</span></p></div>
+<div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · احتمالاً ۴ جمادی‌الاول · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Left page · Possibly 4 Jumada I · Year and age unknown.</span></p></div></div>
   <div class="text">برگ راست
 ۱۷ شهر محرم‌الحرام <span class="gap">[ناخوانا]</span>
 فدایت شوم
@@ -553,6 +621,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image1(1).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۳</small><h2>نامه و حساب‌های دو برگ</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · ۲۵ رجب · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Left page · 25 Rajab · Year and age unknown.</span></p></div></div>
   <div class="text">برگ راست
 فدایت شوم
 <span class="guess">[فرمایش؟]</span> <span class="gap">[ناخوانا]</span> صحت <span class="gap">[ناخوانا]</span> سرکار <span class="gap">[ناخوانا]</span>
@@ -584,6 +654,10 @@ Ali Akhtarian
   <figcaption><bdi class="only">image2(1).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۴</small><h2>دو نامه دربارهٔ کار و حساب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ راست · ۴ رجب · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Right page · 4 Rajab · Year and age unknown.</span></p></div>
+<div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · احتمالاً ۲۱ رجب · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Left page · Possibly 21 Rajab · Year and age unknown.</span></p></div></div>
   <div class="text">برگ راست
 ۴ شهر رجب
 فدایت شوم، با دوام مزاج شریف <span class="gap">[ناخوانا]</span> صحّت <span class="gap">[ناخوانا]</span>
@@ -716,6 +790,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image10-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۹</small><h2>یادداشت روی کاغذ آبی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>اگر «۲۵» به معنی ۱۳۲۵ شمسی باشد، ۱۰ بهمن ۱۳۲۵ برابر با ۳۰ ژانویهٔ ۱۹۴۷ است.</span> <b data-start="1947" data-end="1947">حدود ۷۹ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>If “25” means 1325 SH, the date is 10 Bahman 1325 · 30 January 1947.</span> <b data-start="1947" data-end="1947">About 79 years ago</b></p></div></div>
   <div class="text"><span class="gap">[ناخوانا]</span>، <span class="guess">[رامین؟]</span>، <span class="guess">[پرویز؟]</span>، <span class="guess">[طیس؟]</span>
 <span class="gap">[ناخوانا]</span>، <span class="guess">[رامین؟]</span>، <span class="guess">[پرویز؟]</span>، <span class="guess">[طیس؟]</span>
 
@@ -731,6 +807,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image11-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۰</small><h2>نامه و پیش‌نویس وکالت‌نامه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>پیش‌نویس وکالت‌نامه، برگ چپ · ۹ صفر ۱۳۲۹ قمری · فوریهٔ ۱۹۱۱</span> <b data-start="1911" data-end="1911">حدود ۱۱۵ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Draft power of attorney, left page · 9 Safar 1329 AH · February 1911</span> <b data-start="1911" data-end="1911">About 115 years ago</b></p></div></div>
   <div class="text">برگ راست
 فدایت شوم، رقیمهٔ شریفه <span class="guess">[صادره؟]</span> در باب <span class="gap">[ناخوانا]</span> سرکار <span class="gap">[ناخوانا]</span> را <span class="gap">[ناخوانا]</span>
 به خوبی <span class="gap">[ناخوانا]</span> فرما، صورت <span class="gap">[ناخوانا]</span> در <span class="gap">[ناخوانا]</span> دارم.
@@ -822,6 +900,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image0-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۴</small><h2>دو نامهٔ حاشیه‌دار</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · احتمالاً ۱۳۱۸ قمری · ۱۹۰۰ تا ۱۹۰۱ میلادی</span> <b data-start="1900" data-end="1901">حدود ۱۲۵ تا ۱۲۶ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Left page · Probably 1318 AH · 1900–1901</span> <b data-start="1900" data-end="1901">About 125–126 years ago</b></p></div></div>
   <div class="text">در این <span class="guess">[دم؟]</span>
 رقعهٔ شریفه صادر شده، ادراک <span class="gap">[ناخوانا]</span>
 <span class="gap">[ناخوانا]</span> طرف‌ها و حروف <span class="gap">[ناخوانا]</span>
@@ -838,6 +918,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image1-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۵</small><h2>دو نامه با حاشیه‌نویسی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ راست · احتمالاً ۲ ربیع‌الثانی ۱۳۱۲ قمری · اکتبر ۱۸۹۴</span> <b data-start="1894" data-end="1894">حدود ۱۳۲ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Right page · Likely 2 Rabiʿ II 1312 AH · October 1894</span> <b data-start="1894" data-end="1894">About 132 years ago</b></p></div></div>
   <div class="text">برگ راست
 قبله‌گاها
 احوالات به خیر است. بلکه در عریضهٔ <span class="guess">[جداگانه؟]</span> به عرض می‌رسانم <span class="gap">[ناخوانا]</span>.
@@ -894,6 +976,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image5-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۷</small><h2>نامه‌ای به تبریز و برگی از حساب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>نامهٔ تبریز · ۲ رجب ۱۳۱۲ قمری · دسامبر ۱۸۹۴</span> <b data-start="1894" data-end="1894">حدود ۱۳۲ سال پیش</b></p>
+<p lang="en" dir="ltr"><span>Tabriz letter · 2 Rajab 1312 AH · December 1894</span> <b data-start="1894" data-end="1894">About 132 years ago</b></p></div></div>
   <div class="text">در دارالسلطنهٔ تبریز
 سرای حاجی <span class="guess">[صفر؟]</span>، در <span class="guess">[جوف؟]</span> سرکار قبله‌گاهم <span class="gap">[ناخوانا]</span>، آقای میرزا محمد آقا <span class="gap">[ناخوانا]</span> تقدیم و کارسازی فرمایند.
 تاریخ تحریر دوم شهر رجب المرجب ۱۳۱۲
@@ -995,6 +1079,10 @@ Ali Akhtarian
   <figcaption><bdi class="only">image7-2.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۱</small><h2>نامه‌ها و حساب‌های حاشیه‌دار</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>برگ راست · احتمالاً ۲ رجب · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Right page · Possibly 2 Rajab · Year and age unknown.</span></p></div>
+<div class="dateline"><p lang="fa" dir="rtl"><span>برگ چپ · احتمالاً ۵ صفر · سال و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Left page · Possibly 5 Safar · Year and age unknown.</span></p></div></div>
   <div class="text">برگ راست
 <span class="guess">[۲؟]</span> رجب
 فدایت شوم، رقیمهٔ سرکار <span class="gap">[ناخوانا]</span> چاپار <span class="gap">[ناخوانا]</span> رسید، از سلامت <span class="guess">[سرکار؟]</span> مستحضر شدم.
@@ -1114,6 +1202,8 @@ Ali Akhtarian
   <figcaption><bdi class="only">image8-1.jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۹</small><h2>روی دریا خس نشیند</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
+  <div class="date-notes"><div class="dateline"><p lang="fa" dir="rtl"><span>یادداشت زیر شعر · ذی‌حجه · سال در تصویر دیده نمی‌شود و قدمت نامشخص است.</span></p>
+<p lang="en" dir="ltr"><span>Note below the poem · Dhu al-Hijjah · Year outside the scan, age unknown.</span></p></div></div>
   <div class="text">ناکسی گر از کسی بالا نشیند
 عیب نیست، روی دریا
 خس نشیند، زیر دریا
@@ -1287,7 +1377,7 @@ Ali Akhtarian
 و خود شنید که <span class="gap">[ناخوانا]</span> و عرض کردم <span class="gap">[ناخوانا]</span> ما را هزار <span class="gap">[ناخوانا]</span></div><aside>نثر و مرثیه دربارهٔ اسیران کربلا. برگ دوم در سمت چپ است. خوانش چند سطر از هر دو برگ تقریبی است.</aside></div>
  </article></main><footer><a href="#top">بازگشت به بالای آلبوم <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></footer>
 <dialog class="index" aria-labelledby="index-head"><header><h2 id="index-head">فهرست آلبوم</h2><button aria-label="بستن" onclick="this.closest('dialog').close()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header>
-<p>عنوان‌ها برای یافتن نوشته‌ها افزوده شده‌اند. در ۱۴ تصویر، یکی از دو برگ برای خواندن چرخانده شده است. در این نسخه از هر تصویر یک فایل آمده است. ۸ تصویر ناقص‌اند.</p><h3>یادگارهای خانوادگی</h3><a href="#p9" data-for="p9"><span>۰۱</span><div>یادداشت باباعلی برای مهران<small><bdi>image8.jpg</bdi></small></div></a><a href="#p34" data-for="p34"><span>۰۲</span><div>شجره‌نامهٔ علی اختریان<small><bdi>image0-3.jpg</bdi></small></div></a><a href="#p6" data-for="p6"><span>۰۳</span><div>روی پاکت پستی<small><bdi>image5(2).jpg</bdi></small></div></a><a href="#p5" data-for="p5"><span>۰۴</span><div>تمبرها و مهرهای پست<small><bdi>image4(2).jpg</bdi></small></div></a><h3>نامه‌ها و یادداشت‌ها</h3><a href="#p1" data-for="p1"><span>۰۵</span><div>سهم زمین و نامهٔ تسلیت<small><bdi>image0(3).jpg</bdi></small></div></a><a href="#p2" data-for="p2"><span>۰۶</span><div>در انتظار هزینهٔ سفر<small><bdi>image1(3).jpg</bdi></small></div></a><a href="#p3" data-for="p3"><span>۰۷</span><div>بازگشت به ولایت<small><bdi>image2(3).jpg</bdi></small></div></a><a href="#p4" data-for="p4"><span>۰۸</span><div>عریضه‌ها و مشق نامه<small><bdi>image3(3).jpg</bdi></small></div></a><a href="#p7" data-for="p7"><span>۰۹</span><div>احوال‌پرسی و دعا<small><bdi>image6(2).jpg</bdi></small></div></a><a href="#p14" data-for="p14"><span>۱۰</span><div>عزیزتر از جان، برادر مهربان<small><bdi>image13(1).jpg</bdi></small></div></a><a href="#p16" data-for="p16"><span>۱۱</span><div>دو نامه با نوشته‌های حاشیه<small><bdi>image15(1).jpg</bdi></small></div></a><a href="#p18" data-for="p18"><span>۱۲</span><div>نامهٔ ماه محرم<small><bdi>image0(1).jpg</bdi></small></div></a><a href="#p19" data-for="p19"><span>۱۳</span><div>نامه و حساب‌های دو برگ<small><bdi>image1(1).jpg</bdi></small></div></a><a href="#p20" data-for="p20"><span>۱۴</span><div>دو نامه دربارهٔ کار و حساب<small><bdi>image2(1).jpg</bdi></small></div></a><a href="#p21" data-for="p21"><span>۱۵</span><div>نامه‌ای دربارهٔ زمین<small><bdi>image3(1).jpg</bdi></small></div></a><a href="#p22" data-for="p22"><span>۱۶</span><div>درخواست رسیدگی به میراث<small><bdi>image4-2.jpg</bdi></small></div></a><a href="#p23" data-for="p23"><span>۱۷</span><div>دو برگ از یک مکاتبه<small><bdi>image5-2.jpg</bdi></small></div></a><a href="#p26" data-for="p26"><span>۱۸</span><div>نامه‌ها و نقش‌های رنگی<small><bdi>image9-2.jpg</bdi></small></div></a><a href="#p27" data-for="p27"><span>۱۹</span><div>یادداشت روی کاغذ آبی<small><bdi>image10-1.jpg</bdi></small></div></a><a href="#p28" data-for="p28"><span>۲۰</span><div>نامه و پیش‌نویس وکالت‌نامه<small><bdi>image11-1.jpg</bdi></small></div></a><a href="#p29" data-for="p29"><span>۲۱</span><div>دو نامه دربارهٔ تجارت و حقوق مالک<small><bdi>image12-1.jpg</bdi></small></div></a><a href="#p35" data-for="p35"><span>۲۲</span><div>نامه روی کاغذ تاخورده<small><bdi>image1-3.jpg</bdi></small></div></a><a href="#p36" data-for="p36"><span>۲۳</span><div>نامه با دو رنگ مرکب<small><bdi>image2-3.jpg</bdi></small></div></a><a href="#p48" data-for="p48"><span>۲۴</span><div>دو نامهٔ حاشیه‌دار<small><bdi>image0-1.jpg</bdi></small></div></a><a href="#p49" data-for="p49"><span>۲۵</span><div>دو نامه با حاشیه‌نویسی<small><bdi>image1-1.jpg</bdi></small></div></a><a href="#p51" data-for="p51"><span>۲۶</span><div>دو نامهٔ نیمه‌خوانا<small><bdi>image3-1.jpg</bdi></small></div></a><a href="#p53" data-for="p53"><span>۲۷</span><div>نامه‌ای به تبریز و برگی از حساب<small><bdi>image5-1.jpg</bdi></small></div></a><a href="#p54" data-for="p54"><span>۲۸</span><div>دو نامه و یادداشت حاشیه<small><bdi>image6-1.jpg</bdi></small></div></a><a href="#p55" data-for="p55"><span>۲۹</span><div>دو نامه روی کاغذ آبی<small><bdi>image7-1.jpg</bdi></small></div></a><a href="#p57" data-for="p57"><span>۳۰</span><div>دو نامه با سرآغاز «فدایت شوم»<small><bdi>image9-1.jpg</bdi></small></div></a><h3>حساب‌ها و برگ‌های پراکنده</h3><a href="#p8" data-for="p8"><span>۳۱</span><div>نامه‌ها و حساب‌های حاشیه‌دار<small><bdi>image7-2.jpg</bdi></small></div></a><a href="#p25" data-for="p25"><span>۳۲</span><div>پشت برگ پاره‌شده<small><bdi>image8-2.jpg</bdi></small></div></a><a href="#p37" data-for="p37"><span>۳۳</span><div>پاره‌ای از نامه و حساب<small><bdi>image3-3.jpg</bdi></small></div></a><a href="#p50" data-for="p50"><span>۳۴</span><div>دو نقش مهر<small><bdi>image2-1.jpg</bdi></small></div></a><a href="#p15" data-for="p15"><span>۳۵</span><div>نوشتهٔ مرکبی<small><bdi>image14(1).jpg</bdi></small></div></a><h3>مشق خط و شعر</h3><a href="#p17" data-for="p17"><span>۳۶</span><div>تمرین حروف و عبارت‌ها<small><bdi>image16(1).jpg</bdi></small></div></a><a href="#p24" data-for="p24"><span>۳۷</span><div>سیاه‌مشق روی کاغذ آبی<small><bdi>image6-2.jpg</bdi></small></div></a><a href="#p52" data-for="p52"><span>۳۸</span><div>مشق قلم و طرح پیکر<small><bdi>image4-1.jpg</bdi></small></div></a><a href="#p56" data-for="p56"><span>۳۹</span><div>روی دریا خس نشیند<small><bdi>image8-1.jpg</bdi></small></div></a><h3>روایت‌ها و مرثیه‌ها</h3><a href="#p13" data-for="p13"><span>۴۰</span><div>روایت اهل بیت در شام<small><bdi>image12.jpg</bdi></small></div></a><a href="#p10" data-for="p10"><span>۴۱</span><div>گفت‌وگوی سکینه با دختر یزید<small><bdi>image9(2).jpg</bdi></small></div></a><a href="#p11" data-for="p11"><span>۴۲</span><div>سکینه و زینب در شام<small><bdi>image10(2).jpg</bdi></small></div></a><a href="#p12" data-for="p12"><span>۴۳</span><div>نوحه و روایت اسیران کربلا<small><bdi>image11(2).jpg</bdi></small></div></a></dialog>
+<p>عنوان‌ها برای یافتن نوشته‌ها افزوده شده‌اند. در ۱۴ تصویر، یکی از دو برگ برای خواندن چرخانده شده است. در این نسخه از هر تصویر یک فایل آمده است. ۸ تصویر ناقص‌اند.</p><h3>یادگارهای خانوادگی</h3><a href="#p9" data-for="p9"><span>۰۱</span><div>یادداشت باباعلی برای مهران<small><bdi>image8.jpg</bdi></small></div></a><a href="#p34" data-for="p34"><span>۰۲</span><div>شجره‌نامهٔ علی اختریان<small lang="en" dir="ltr">Ali Akhtarian’s family tree</small><small><bdi>image0-3.jpg</bdi></small></div></a><a href="#p6" data-for="p6"><span>۰۳</span><div>روی پاکت پستی<small><bdi>image5(2).jpg</bdi></small></div></a><a href="#p5" data-for="p5"><span>۰۴</span><div>تمبرها و مهرهای پست<small><bdi>image4(2).jpg</bdi></small></div></a><h3>نامه‌ها و یادداشت‌ها</h3><a href="#p1" data-for="p1"><span>۰۵</span><div>سهم زمین و نامهٔ تسلیت<small><bdi>image0(3).jpg</bdi></small></div></a><a href="#p2" data-for="p2"><span>۰۶</span><div>در انتظار هزینهٔ سفر<small><bdi>image1(3).jpg</bdi></small></div></a><a href="#p3" data-for="p3"><span>۰۷</span><div>بازگشت به ولایت<small><bdi>image2(3).jpg</bdi></small></div></a><a href="#p4" data-for="p4"><span>۰۸</span><div>عریضه‌ها و مشق نامه<small><bdi>image3(3).jpg</bdi></small></div></a><a href="#p7" data-for="p7"><span>۰۹</span><div>احوال‌پرسی و دعا<small><bdi>image6(2).jpg</bdi></small></div></a><a href="#p14" data-for="p14"><span>۱۰</span><div>عزیزتر از جان، برادر مهربان<small><bdi>image13(1).jpg</bdi></small></div></a><a href="#p16" data-for="p16"><span>۱۱</span><div>دو نامه با نوشته‌های حاشیه<small><bdi>image15(1).jpg</bdi></small></div></a><a href="#p18" data-for="p18"><span>۱۲</span><div>نامهٔ ماه محرم<small><bdi>image0(1).jpg</bdi></small></div></a><a href="#p19" data-for="p19"><span>۱۳</span><div>نامه و حساب‌های دو برگ<small><bdi>image1(1).jpg</bdi></small></div></a><a href="#p20" data-for="p20"><span>۱۴</span><div>دو نامه دربارهٔ کار و حساب<small><bdi>image2(1).jpg</bdi></small></div></a><a href="#p21" data-for="p21"><span>۱۵</span><div>نامه‌ای دربارهٔ زمین<small><bdi>image3(1).jpg</bdi></small></div></a><a href="#p22" data-for="p22"><span>۱۶</span><div>درخواست رسیدگی به میراث<small><bdi>image4-2.jpg</bdi></small></div></a><a href="#p23" data-for="p23"><span>۱۷</span><div>دو برگ از یک مکاتبه<small><bdi>image5-2.jpg</bdi></small></div></a><a href="#p26" data-for="p26"><span>۱۸</span><div>نامه‌ها و نقش‌های رنگی<small><bdi>image9-2.jpg</bdi></small></div></a><a href="#p27" data-for="p27"><span>۱۹</span><div>یادداشت روی کاغذ آبی<small><bdi>image10-1.jpg</bdi></small></div></a><a href="#p28" data-for="p28"><span>۲۰</span><div>نامه و پیش‌نویس وکالت‌نامه<small><bdi>image11-1.jpg</bdi></small></div></a><a href="#p29" data-for="p29"><span>۲۱</span><div>دو نامه دربارهٔ تجارت و حقوق مالک<small><bdi>image12-1.jpg</bdi></small></div></a><a href="#p35" data-for="p35"><span>۲۲</span><div>نامه روی کاغذ تاخورده<small><bdi>image1-3.jpg</bdi></small></div></a><a href="#p36" data-for="p36"><span>۲۳</span><div>نامه با دو رنگ مرکب<small><bdi>image2-3.jpg</bdi></small></div></a><a href="#p48" data-for="p48"><span>۲۴</span><div>دو نامهٔ حاشیه‌دار<small><bdi>image0-1.jpg</bdi></small></div></a><a href="#p49" data-for="p49"><span>۲۵</span><div>دو نامه با حاشیه‌نویسی<small><bdi>image1-1.jpg</bdi></small></div></a><a href="#p51" data-for="p51"><span>۲۶</span><div>دو نامهٔ نیمه‌خوانا<small><bdi>image3-1.jpg</bdi></small></div></a><a href="#p53" data-for="p53"><span>۲۷</span><div>نامه‌ای به تبریز و برگی از حساب<small><bdi>image5-1.jpg</bdi></small></div></a><a href="#p54" data-for="p54"><span>۲۸</span><div>دو نامه و یادداشت حاشیه<small><bdi>image6-1.jpg</bdi></small></div></a><a href="#p55" data-for="p55"><span>۲۹</span><div>دو نامه روی کاغذ آبی<small><bdi>image7-1.jpg</bdi></small></div></a><a href="#p57" data-for="p57"><span>۳۰</span><div>دو نامه با سرآغاز «فدایت شوم»<small><bdi>image9-1.jpg</bdi></small></div></a><h3>حساب‌ها و برگ‌های پراکنده</h3><a href="#p8" data-for="p8"><span>۳۱</span><div>نامه‌ها و حساب‌های حاشیه‌دار<small><bdi>image7-2.jpg</bdi></small></div></a><a href="#p25" data-for="p25"><span>۳۲</span><div>پشت برگ پاره‌شده<small><bdi>image8-2.jpg</bdi></small></div></a><a href="#p37" data-for="p37"><span>۳۳</span><div>پاره‌ای از نامه و حساب<small><bdi>image3-3.jpg</bdi></small></div></a><a href="#p50" data-for="p50"><span>۳۴</span><div>دو نقش مهر<small><bdi>image2-1.jpg</bdi></small></div></a><a href="#p15" data-for="p15"><span>۳۵</span><div>نوشتهٔ مرکبی<small><bdi>image14(1).jpg</bdi></small></div></a><h3>مشق خط و شعر</h3><a href="#p17" data-for="p17"><span>۳۶</span><div>تمرین حروف و عبارت‌ها<small><bdi>image16(1).jpg</bdi></small></div></a><a href="#p24" data-for="p24"><span>۳۷</span><div>سیاه‌مشق روی کاغذ آبی<small><bdi>image6-2.jpg</bdi></small></div></a><a href="#p52" data-for="p52"><span>۳۸</span><div>مشق قلم و طرح پیکر<small><bdi>image4-1.jpg</bdi></small></div></a><a href="#p56" data-for="p56"><span>۳۹</span><div>روی دریا خس نشیند<small><bdi>image8-1.jpg</bdi></small></div></a><h3>روایت‌ها و مرثیه‌ها</h3><a href="#p13" data-for="p13"><span>۴۰</span><div>روایت اهل بیت در شام<small><bdi>image12.jpg</bdi></small></div></a><a href="#p10" data-for="p10"><span>۴۱</span><div>گفت‌وگوی سکینه با دختر یزید<small><bdi>image9(2).jpg</bdi></small></div></a><a href="#p11" data-for="p11"><span>۴۲</span><div>سکینه و زینب در شام<small><bdi>image10(2).jpg</bdi></small></div></a><a href="#p12" data-for="p12"><span>۴۳</span><div>نوحه و روایت اسیران کربلا<small><bdi>image11(2).jpg</bdi></small></div></a></dialog>
 <dialog class="viewer" aria-label="نمای بزرگ تصویر"><header>
 <button id="close">بستن ×</button><bdi id="current"></bdi>
 <div class="links"><button aria-label="چرخش به راست" id="rotate"><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-2 8m2-15v7h-7"/></svg>چرخش</button>
@@ -1312,7 +1402,7 @@ for(const a of articles){
  a.querySelectorAll('.file').forEach(b=>b.onclick=()=>showScan(img,b.dataset.id))
  a.querySelector('.scan').onclick=()=>openImage(img)
  for(const copy of a.querySelectorAll('.copy')){
- const en=!!copy.closest('#letter-en'),txt=a.querySelector(en?'.translation':'.text'),old=copy.innerHTML
+ const en=!!copy.closest('#letter-en,#tree-en'),txt=a.querySelector(en?'.translation':'.text'),old=copy.innerHTML
  const copied=en?'Copied':'کپی شد'
  copy.onclick=async()=>{
   try{await navigator.clipboard.writeText(txt.innerText);copy.textContent=copied}
@@ -1345,6 +1435,13 @@ for(const box of [gallery,help])box.onclick=e=>{
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close()
 }
 
+const asOfYear=new Date().getFullYear()
+for(const item of $$('[data-start][data-end]')){
+ const low=asOfYear-Number(item.dataset.end),high=asOfYear-Number(item.dataset.start)
+ const span=low===high?String(low):low+'–'+high
+ item.textContent=item.parentElement.lang==='fa'?'حدود '+digits(span.replace('–',' تا '))+' سال پیش':'About '+span+' years ago'
+}
+for(const year of $$('[data-asof]'))year.textContent=year.closest('[lang]').lang==='fa'?digits(asOfYear):String(asOfYear)
 const searchable=articles.map(a=>normalize(a.textContent+(a.id==='p9'?' '+$('.dedication').textContent+' '+$('.story-en p').textContent:'')))
 function search(move=true){
  const q=normalize(query.value)
@@ -1362,7 +1459,7 @@ $('#toc').onclick=()=>index.showModal()
 index.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();index.close();query.value='';search(false);const target=document.getElementById(a.dataset.for);target.scrollIntoView();try{history.replaceState(null,'',a.hash)}catch{};target.querySelector('.scan').focus({preventScroll:true})})
 index.onclick=e=>{if(e.target===index&&e.clientX<index.getBoundingClientRect().left)index.close()}
 $('#save').onclick=()=>{
- const content=articles.map(a=>[a.querySelector('h2').textContent,a.dataset.files.split(',').map(i=>files[i][0]).join('  /  '),a.querySelector('.text').textContent,a.querySelector('#letter-title')?.textContent,a.querySelector('.translation')?.textContent,a.querySelector('aside')?.textContent,a.querySelector('.warning')?.textContent].filter(Boolean).join('\n')).join('\n\n────────────\n\n')
+ const content=articles.map(a=>[a.querySelector('h2').textContent,a.dataset.files.split(',').map(i=>files[i][0]).join('  /  '),Array.from(a.querySelectorAll('.dateline p'),p=>[...p.children].map(el=>el.textContent.trim()).join(' · ')).join('\n'),a.querySelector('.text').textContent,a.querySelector('#letter-title,#tree-title')?.textContent,a.querySelector('.translation')?.textContent,a.querySelector('aside')?.textContent,a.querySelector('#tree-en aside')?.textContent,a.querySelector('.warning')?.textContent].filter(Boolean).join('\n')).join('\n\n────────────\n\n')
  const url=URL.createObjectURL(new Blob(['\ufeffآلبوم باباعلی\n\n'+$('.dedication').textContent+'\n\nBaba Ali’s Album\n'+$('.story-en p').textContent+'\n\n[ناخوانا] بخش خوانده‌نشده را نشان می‌دهد و [واژه؟] خوانش احتمالی است.\n\n',content],{type:'text/plain;charset=utf-8'}))
  const a=document.createElement('a');a.href=url;a.download='Baba-Ali.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),30000)
 }
