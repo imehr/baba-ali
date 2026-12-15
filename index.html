@@ -231,7 +231,7 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 @media print{.date-notes,.dateline p[lang=en]{font-size:10pt}.tree-jump{display:none}#tree-en{break-before:page}}
 
 .envelope-note{color:var(--ink);font-size:17px}
-.envelope-note a{color:var(--red);text-underline-offset:4px}
+.envelope-link,.envelope-note a{color:var(--red);text-underline-offset:4px}
 .envelope-note p[lang=en]{margin-top:15px;font:18px/1.6 Georgia,serif}
 .envelope-detail{color:var(--soft);margin-top:16px;font-size:15px}
 </style></head>
@@ -272,7 +272,7 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
   <div class="text">به نام خدا
 خط‌هایی که در این آلبوم ملاحظه می‌فرمایید خط دو نفر از عموهایم به نام آقایان میرزا ابراهیم برومند متخلص به کاتب، مدیر مدرسهٔ صداقت اردبیل و کربلائی عزیزعلی خرّم، خواروبارفروش محلهٔ ملاهادی اردبیل می‌باشد که بین هشتاد تا نود سال قبل نوشته شده و من آن‌ها را در این آلبوم قرار داده و در شب سالگرد تولد نوهٔ عزیزم آقای مهران مظفری که مشتاق خط و خط‌نویسی است به عنوان یادگار به ایشان تقدیم نمودم. باشد که سالیان دراز هر وقت آن‌ها را دید یادی هم از باباعلی‌اش بکند.
 
-خط روی پاکت پستی هم تنها خط یادگاری از پدر مرحومم مشهدی محمد اختریان می‌باشد که الحق نسبت به دو برادر دیگرش بدخط محض است.
+<a class="envelope-link" href="#p6">خط روی پاکت پستی</a> هم تنها خط یادگاری از پدر مرحومم مشهدی محمد اختریان می‌باشد که الحق نسبت به دو برادر دیگرش بدخط محض است.
 
 بتاریخ نوزدهم اردیبهشت ماه یک هزار و سیصد و شصت و هشت شمسی
 مطابق با روز تولد خودم در سال ۱۳۰۴ و شب تولد مهران در سال ۱۳۵۱ شمسی
@@ -288,7 +288,7 @@ They wrote these pages eighty to ninety years ago. I gathered them in this album
 
 May he think of his Baba Ali, too, whenever he looks at these pages in the years to come.
 
-The writing on the envelope is the only sample I have of my late father’s handwriting. To tell the truth, my father, Mashhadi Mohammad Akhtarian, had dreadful handwriting compared with his two brothers.
+<a class="envelope-link" href="#p6">The writing on the envelope</a> is the only sample I have of my late father’s handwriting. To tell the truth, my father, Mashhadi Mohammad Akhtarian, had dreadful handwriting compared with his two brothers.
 
 19 Ordibehesht 1368 (9 May 1989)
 I was born on this day in 1304, and Mehran was born on this night in 1351, by the Iranian solar calendar.
@@ -1421,7 +1421,7 @@ for(const a of articles){
 }
 }
 for(const img of $$('[data-art]'))img.src=scanView(img.dataset.art)
-for(const link of $$('.stories a,.envelope-note a'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
+for(const link of $$('.stories a,.envelope-note a,.envelope-link'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
 const gallery=$('.gallery'), help=$('.help')
 $('#guide').onclick=()=>help.showModal()
 $('#gallery').onclick=()=>{
