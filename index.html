@@ -234,6 +234,12 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 .envelope-link,.envelope-note a{color:var(--red);text-underline-offset:4px}
 .envelope-note p[lang=en]{margin-top:15px;font:18px/1.6 Georgia,serif}
 .envelope-detail{color:var(--soft);margin-top:16px;font-size:15px}
+
+.envelope-side{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:2px 14px;padding:9px 4px;background:var(--wash);border-block-end:1px solid var(--line)}
+.envelope-side a{color:var(--red);font-weight:600;line-height:1.6;text-underline-offset:4px}
+.envelope-side [lang=en]{font:600 15px/1.6 Georgia,serif}
+@media(min-width:731px){#p5 .scan img,#p6 .scan img{max-height:calc(100svh - 265px)}}
+@media print{.envelope-side{display:none}}
 </style></head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -364,6 +370,7 @@ Dated 1414 AH.</div>
  </article>
 <article id="p6" data-files="39" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی روی پاکت پستی" type="button"><img alt="روی پاکت پستی" width="1649" height="2350" decoding="async" data-id="39"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
+  <div class="envelope-side"><a lang="fa" dir="rtl" href="#p5">پشت پاکت و تمبرها</a><a lang="en" dir="ltr" href="#p5">View the back and stamps</a></div>
   <figcaption><bdi class="only">image5(2).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۳</small><h2>روی پاکت پستی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
@@ -379,6 +386,7 @@ Dated 1414 AH.</div>
  </article>
 <article id="p5" data-files="38" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی تمبرها و مهرهای پست" type="button"><img alt="تمبرها و مهرهای پست" width="2350" height="1657" decoding="async" data-id="38"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
+  <div class="envelope-side"><a lang="fa" dir="rtl" href="#p6">روی پاکت و نشانی</a><a lang="en" dir="ltr" href="#p6">View the front and address</a></div>
   <figcaption><bdi class="only">image4(2).jpg</bdi></figcaption></figure>
   <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۴</small><h2>تمبرها و مهرهای پست</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
@@ -1421,7 +1429,7 @@ for(const a of articles){
 }
 }
 for(const img of $$('[data-art]'))img.src=scanView(img.dataset.art)
-for(const link of $$('.stories a,.envelope-note a,.envelope-link'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
+for(const link of $$('.stories a,.envelope-note a,.envelope-link,.envelope-side a'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
 const gallery=$('.gallery'), help=$('.help')
 $('#guide').onclick=()=>help.showModal()
 $('#gallery').onclick=()=>{
