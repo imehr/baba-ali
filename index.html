@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#103e3d">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>آلبوم باباعلی | دست‌نوشته‌ها و نامه‌ها</title>
 <style>
-:root{--ink:#1c303c;--soft:#506572;--blue:#185663;--sheet:#f8faf9;--line:#c8d6d8;--wash:#e5eff0;--red:#89442b;--amber:#fcf0d7;--max:1370px;--pad:clamp(18px,5vw,84px);--nav:77px}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure{margin:0}
-body{color:var(--ink);background:var(--sheet);font:16px/1.75 "Geeza Pro",Tahoma,Arial,sans-serif}
+body{color:var(--ink);background:var(--sheet);font:16px/1.75 "Geeza Pro","Noto Naskh Arabic",Tahoma,serif}
 button,input{font:inherit;color:inherit}
 button,a{cursor:pointer;touch-action:manipulation}
 button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;padding:7px 12px;line-height:1.55;border-radius:6px;color:var(--blue)}
@@ -15,26 +15,9 @@ button:hover,.index a:hover{background:var(--wash)}
 :focus-visible{outline:3px solid #bb701a;outline-offset:3px}
 svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
 .wrap{width:min(calc(100% - 2 * var(--pad)),var(--max));margin-inline:auto}
-.mast{display:flex;gap:20px;align-items:center;justify-content:space-between;padding-block:12px 15px}
-.album-title{width:min(100%,clamp(305px,29vw,375px));flex:none}
-.dedication{font-size:15px;line-height:1.85;color:var(--blue);text-wrap:balance;margin-top:4px}
-h1{font-size:clamp(54px,6.5vw,90px);line-height:0;flex:none}h1 svg{display:block;width:3.854em;height:auto;max-width:100%}
-.intro{max-width:680px;font-size:16px;color:var(--soft)}
-.intro p:first-child{font-weight:700;color:var(--ink);margin-bottom:4px}
 .gap,.guess{font-size:.9em}
 .gap{color:#7b4a38}
 .guess{color:#815014;background:var(--amber);border-radius:3px}
-nav{position:sticky;top:0;z-index:4;background:var(--sheet);border-block:1px solid var(--line)}
-.tools,.options,.find,.links{display:flex;align-items:center;gap:12px}
-.tools{min-height:65px;justify-content:space-between;padding-block:10px}
-.primary{background:var(--blue);color:white;padding-inline:17px}
-.primary:hover{background:#123f4a}
-.find{background:white;border:1px solid #a6bec3;border-radius:6px;gap:8px;min-width:0;padding-inline:12px;color:var(--soft)}
-.find:focus-within{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
-.find input{width:clamp(195px,26vw,392px);min-width:0;background:none;border:0;outline:0;font-size:16px;padding:6px 0;line-height:1.7}
-input::placeholder{color:#5d6d75;opacity:1}
-#count{font-size:14px;white-space:nowrap;color:var(--soft)}
-.tools button{white-space:nowrap}
 main{padding-bottom:44px}
 article{scroll-margin-top:var(--nav);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(25px,4vw,72px);padding-block:48px;align-items:start}
 article:first-of-type{padding-top:32px}
@@ -54,7 +37,7 @@ figcaption{display:flex;align-items:center;justify-content:center;gap:5px;flex-w
 .reading small{color:var(--blue);font-size:15px}
 h2{font-size:clamp(23px,2.1vw,31px);line-height:1.6;text-wrap:balance}
 .copy{white-space:nowrap;font-size:14px;padding-inline:8px}
-.text{font-family:"Geeza Pro","Al Bayan",Tahoma,Arial,sans-serif;font-size:clamp(19px,1.48vw,23px);line-height:2.04;white-space:pre-line;overflow-wrap:anywhere}
+.text{font-family:"Geeza Pro","Al Bayan","Noto Naskh Arabic",Tahoma,serif;font-size:clamp(19px,1.48vw,23px);line-height:2.04;white-space:pre-line;overflow-wrap:anywhere}
 #p9 .text{line-height:2.13}
 aside,.warning{color:var(--soft);line-height:1.95;font-size:16px}
 aside{margin-top:24px;padding-top:14px;border-top:1px dashed var(--line)}
@@ -82,89 +65,183 @@ body:has(dialog[open]){overflow:hidden}
 #empty{text-align:center;padding:70px 0}
 #empty button{margin-top:15px}
 [hidden]{display:none!important}
-@media(max-width:920px){
-.mast{flex-direction:column;align-items:start;gap:8px;padding:12px 0 19px}
-.intro{max-width:none;font-size:15px}
-#save span{display:none}
-.tools,.options,.links{gap:7px}
-article{gap:24px}
+:root{--ink:#202f2f;--soft:#645e53;--line:#d7cebc;--blue:#103e3d;--red:#95482d;--sheet:#faf8f2;--wash:#efe9db;--amber:#fbe8c3;--max:1300px;--pad:clamp(20px,6vw,100px);--nav:80px}
+.cover{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#fffdf5 2%,#f7efdc 79%,#efe2c6)}
+.cover:after{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0H160V160H0Z'/%3E%3C/svg%3E");opacity:.085;mix-blend-mode:multiply;pointer-events:none}
+.mast{position:relative;width:min(61%,930px);margin:auto;text-align:center;padding:clamp(18px,2vw,36px) 0 clamp(35px,3.2vw,55px)}
+h1{line-height:0}
+h1 svg{display:block;width:clamp(280px,25vw,385px);height:auto;max-width:85%;margin:0 auto}
+#album-en{font:italic clamp(28px,2.25vw,38px)/1.25 Georgia,"Times New Roman",serif;color:var(--blue);display:flex;align-items:center;justify-content:center;gap:18px;margin:2px auto 26px}
+#album-en:before,#album-en:after{content:'';height:7px;width:68px;background:linear-gradient(#aa8553,#aa8553) left center/58px 1px no-repeat,linear-gradient(45deg,#aa8553,#aa8553) right center/7px 7px no-repeat;clip-path:polygon(0 0,calc(100% - 10px) 0,calc(100% - 10px) 50%,calc(100% - 7px) 50%,calc(100% - 3.5px) 0,100% 50%,calc(100% - 3.5px) 100%,calc(100% - 7px) 50%,calc(100% - 10px) 50%,calc(100% - 10px) 100%,0 100%)}
+#album-en:after{transform:scaleX(-1)}
+.stories{display:grid;grid-template-columns:1fr 1fr;position:relative;gap:clamp(40px,5vw,80px);color:#303a34}
+.stories:after{content:'';position:absolute;top:0;bottom:0;left:50%;width:1px;background:linear-gradient(transparent,#cabea4 12% 88%,transparent)}
+.stories>div{display:flex;flex-direction:column;align-items:flex-start;text-align:start;justify-content:space-between;gap:17px}
+.stories p{text-wrap:pretty}
+.dedication{font-size:clamp(17px,1.35vw,21px);line-height:1.95}
+.story-en p{font:clamp(17px,1.35vw,21px)/1.59 Georgia,"Times New Roman",serif}
+.stories a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--red);font-size:16px;font-weight:bold;line-height:1.5}
+.story-en a{font:600 15px/1.5 Georgia,serif}
+.stories a:hover{text-decoration:underline;text-underline-offset:5px}
+.stories svg{width:17px;height:17px;transition:transform .2s}
+.stories a:hover svg{transform:translateY(3px)}
+.collage{position:absolute;inset:0;z-index:-1;pointer-events:none;user-select:none}
+.paper{position:absolute;width:clamp(275px,27vw,505px);filter:drop-shadow(0 3px 3px #412b122b) drop-shadow(1px 11px 16px #54370d33)}
+.paper>div{position:relative;overflow:hidden}
+.paper img{display:block;width:100%;filter:saturate(.83) contrast(.97) brightness(.98);pointer-events:none}
+.paper.hand{left:calc(16.6% - clamp(275px,27vw,505px));top:-11%;transform:rotate(11deg)}
+.hand img{width:257%;margin-left:-17%;margin-right:-140%;margin-top:-15%;margin-bottom:-11%}
+.paper.cream{right:calc(16.1% - clamp(275px,27vw,505px));top:-27%;transform:rotate(-11deg)}
+.cream img{width:248%;margin-right:-14%;margin-left:-134%;margin-top:-15%;margin-bottom:-11%}
+.paper.blue{right:calc(17.3% - clamp(275px,27vw,505px));top:37%;transform:rotate(13deg)}
+.blue img{width:229%;margin-left:-10%;margin-right:-119%;margin-block:-11%}
+.paper.stamp{left:calc(10% - clamp(245px,23vw,440px));top:51%;transform:rotate(19deg);width:clamp(245px,23vw,440px)}
+.stamp img{width:252%;margin-left:-79%;margin-right:-73%;margin-top:-36%;margin-bottom:-29%}
+.stamp>div{clip-path:polygon(1% 8%,10% 2%,27% 0,74% 5%,100% 13%,98% 96%,95% 100%,0 96%)}
+nav{position:sticky;top:0;z-index:4;color:#fffdf3;background:var(--blue);box-shadow:0 3px 9px #1733310f}
+.tools,.options,.links,.find{display:flex;align-items:center}
+.tools{position:relative;gap:24px;justify-content:space-between;min-height:68px;padding-block:11px}
+.tools button,.tools a{color:inherit;padding:8px 10px;border-radius:4px;display:inline-flex;align-items:center;gap:9px;white-space:nowrap;text-decoration:none;line-height:1.45}
+.tools button:hover,.tools a:hover{background:#ffffff1a}
+.tools :focus-visible{outline-color:#ebc783}
+.tools svg{color:#efd8ab;width:20px;height:20px}
+.options,.tools .links{gap:clamp(6px,1.1vw,20px)}
+#toc{padding-right:0}
+#toc b{font:inherit;font-size:14px;color:#efd8ab}
+.tools .links a{border-inline-start:1px solid #ffffff40;border-radius:0}
+.find{width:min(32vw,415px);gap:10px;border-radius:4px;padding:8px 14px;color:#fbfaf1;background:#ffffff10;border:1px solid #e5dfcc5c;min-width:0}
+.find:focus-within{border-color:#eed2a5;background:#ffffff19}
+.find input{width:100%;min-width:0;outline:0;border:none;background:none;color:inherit;padding:0;font-size:16px;line-height:1.55}
+input::placeholder{color:#e6eae0;opacity:1}
+#count{color:#f2d8a6;white-space:nowrap;font-size:14px}
+#count:empty{display:none}
+#empty button{background:var(--blue);color:white}
+.links{gap:8px}
+article,article:first-of-type{padding-block:clamp(42px,4.3vw,76px)}
+.scan{border:1px solid #ded4c0;box-shadow:0 1px 3px #432b1814,0 8px 24px #593a1d15;background:#fffdf8}
+.scan img{max-height:calc(100svh - 191px)}
+.scan span{background:#103e3def;left:14px;bottom:14px;border-radius:3px;padding:7px 12px}
+.reading small{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--red);margin-bottom:6px}
+.reading small:before{content:'';width:23px;height:1px;background:#b58f61}
+.reading header{align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px}
+.reading h2{font-size:clamp(25px,2.1vw,34px);color:var(--blue);line-height:1.5}
+.copy{color:var(--soft);gap:6px;padding:7px}
+.text{font-size:clamp(19px,1.53vw,24px)}
+#letter-en{margin-top:2.5rem;scroll-margin-top:var(--nav);padding-top:1.2rem}
+#letter-en h2{font:normal clamp(26px,2.2vw,34px)/1.25 Georgia,serif}
+#letter-en small{font:italic 17px Georgia,serif}
+.translation{font:clamp(18px,1.48vw,23px)/1.68 Georgia,serif;white-space:pre-line;text-wrap:pretty}
+dialog::backdrop{background:#082826ba}
+.index{width:min(485px,96vw)}
+.index a span,.index h3{color:var(--red)}
+.index a{padding-block:13px}
+.index a small{font-size:10px}
+.gallery,.help{width:min(94vw,1120px);max-height:90svh;margin:auto;overflow:auto;overscroll-behavior:contain}
+.help{width:min(91vw,480px)}
+.gallery header,.help header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:var(--sheet);border-bottom:1px solid var(--line);padding:15px 24px;z-index:1}
+.intro{padding:22px 24px 32px;line-height:2}
+.intro p:first-child{font-weight:700;margin-bottom:10px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(184px,40%),1fr));gap:26px 20px;padding:25px}
+.tiles a{text-decoration:none;color:var(--blue);line-height:1.6}
+.tiles a:hover{text-decoration:underline}
+.tiles img{display:block;width:100%;aspect-ratio:1.32;object-fit:contain;background:#fff;border:1px solid var(--line);margin-bottom:10px}
+.tiles a:hover img{border-color:var(--blue)}
+@media(max-width:1050px){
+.mast{width:68%}.stories{gap:34px}.tools{gap:10px}
+#guide span,#save span{display:none}
+.paper.hand{left:calc(12% - clamp(275px,27vw,505px))}.paper.cream{right:calc(11.5% - clamp(275px,27vw,505px))}.paper.blue{right:calc(12% - clamp(275px,27vw,505px))}
+article{gap:28px}
+}
+@media(max-width:800px){
+.mast{width:84%;padding-block:19px 29px}.stories{gap:26px}.collage{height:220px;mask-image:linear-gradient(black 63%,transparent)}
+.paper.hand{left:-266px;transform:rotate(19deg)}.paper.cream{right:-275px;transform:rotate(-21deg)}.paper.stamp{display:none}.paper.blue{right:-247px;top:15%}
+.tools button,.tools a{padding:7px;gap:6px}
+.find{flex:1;padding-inline:9px}#gallery span,.tools .links a{display:none}
 }
 @media(max-width:730px){
-:root{--nav:74px}
-article{grid-template-columns:1fr;gap:18px;padding-block:28px}
+:root{--nav:70px}
+article,article:first-of-type{grid-template-columns:1fr;gap:20px;padding-block:30px}
 figure{position:static}
-.scan img{max-height:53svh}
-.tools button{padding:9px}
-.tools .primary{padding-inline:12px}
-.primary svg{display:none}
-.options{flex:1;min-width:0}
-.find{flex:1;padding-inline:8px;gap:5px}
-.find input{width:100%}
-#count{font-size:12px}
-#count:empty{display:none}
-.tools{min-height:60px}
-.reading header{margin-bottom:14px}
+.scan img{max-height:54svh}
+.reading header{margin-bottom:12px;padding-bottom:12px}
 .text{line-height:1.95}
 .viewer header{padding:6px 10px}
 .viewer button{padding:7px 8px;font-size:14px}
 .viewer .links{gap:3px}
 #current{font-size:11px}
-#save{padding-inline:5px}
 }
-@media(max-width:450px){.find svg{display:none}.find input{font-size:16px}.tools .primary{font-size:14px}#count{font-size:12px}.viewer header{justify-content:center}}
+@media(max-width:640px){
+:root{--pad:20px}
+.mast{width:calc(100% - 2 * var(--pad));max-width:465px;padding:18px 0 24px}
+h1 svg{width:min(57vw,260px)}
+#album-en{font-size:25px;gap:10px;margin-bottom:20px}
+#album-en:before,#album-en:after{width:33px;background-size:22px 1px,7px 7px}
+.stories{display:flex;flex-direction:column;gap:14px}
+.stories>div{gap:6px}.stories:after{display:none}
+.story-en{border-top:1px solid #d7c9b1;padding-top:14px}
+.stories p{font-size:16px;line-height:1.8}.story-en p{line-height:1.5;font-size:17px}
+.collage{height:min(43vw,178px)}
+.paper{width:165px}.paper.hand{left:-125px}.paper.cream{right:-125px}.paper.blue{right:-116px;top:20%}
+.tools{gap:6px;min-height:59px;padding:8px 0}.tools .links,.options{gap:0}
+.tools{width:calc(100% - 22px)}
+.tools button{font-size:15px;padding:8px 6px}.tools svg{width:19px;height:19px}
+#toc b{display:none}.find{gap:5px;padding:7px}
+#count{font-size:12px}#count:not(:empty)~.links #guide{display:none}
+.tiles{padding:16px;gap:18px 12px}
+}
+@media(max-width:420px){.find input::placeholder{color:transparent}.find:has(input:placeholder-shown):after{content:"جست‌وجو";pointer-events:none;position:absolute;margin-inline-start:25px;color:#e6eae0}.tools:has(#count:not(:empty)) .find:after{display:none}.reading h2{font-size:22px}.copy{font-size:13px;padding-inline:3px}}
+
+@media(min-width:1051px){.tools .links,.tools .options{flex:1}.tools .links{justify-content:flex-end}}
+@media(min-width:801px) and (max-width:1060px){.paper.stamp{left:calc(7% - 245px);top:55%}.paper.hand{top:0}.paper.cream{top:-12%}}
+@media(min-width:1600px){.paper.cream{top:-44%}}
+@media(max-width:640px){.paper.cream{top:-10%}.paper.hand{top:-13%}}
+
+@media(max-width:360px){.paper.hand{left:-139px}.paper.cream{right:-141px}.paper.blue{right:-138px}#album-en{font-size:23px}}
+@media(min-width:1900px){.paper.hand{left:calc(20% - 505px)}.paper.cream{right:calc(19% - 505px)}.paper.stamp{left:calc(12% - 440px)}.paper.blue{right:calc(19.5% - 505px)}}
+footer{border-top:1px solid var(--line);padding-block:28px 38px;text-align:center}
+footer a{display:inline-flex;align-items:center;gap:10px;color:var(--blue);text-underline-offset:5px}
+@media print{footer{display:none}.mast{width:100%;padding-block:0}.cover{background:white}.cover:after{display:none}.stories{display:grid;grid-template-columns:1fr 1fr}.stories p{font-size:11pt}.translation{font-size:12pt}#letter-en{break-before:page}}
+
 @media print{
 body{background:white;color:black}
-nav,dialog,.copy,.scan span,#empty{display:none!important}
+nav,dialog,.copy,.scan span,#empty,.collage,.stories a{display:none!important}
 .wrap{width:auto}.mast{padding:0}article{display:block;break-before:page;padding:0}article:first-of-type{break-before:auto}
 figure{position:static;float:right;width:43%;margin:0 0 10pt 14pt}.scan{box-shadow:none}
 .text{font-size:12pt;line-height:1.8}
 h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=true]{box-shadow:none}
 }
 
-.mast{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:22px clamp(25px,4vw,72px);padding-block:12px 18px}
-.album-title{width:100%}
-.dedication{max-width:55ch;font-size:17px;text-wrap:pretty}
-.story-en{color:var(--blue);font:clamp(17px,1.4vw,21px)/1.6 Georgia,"Times New Roman",serif;text-wrap:pretty}
-.story-en h2{font:normal clamp(30px,3.2vw,48px)/1.15 Georgia,"Times New Roman",serif;margin-bottom:14px}
-.story-en a{display:inline-block;margin-top:14px;color:var(--blue);font:600 15px/1.6 Arial,sans-serif;text-decoration-thickness:1px;text-underline-offset:4px}
-.intro{grid-column:1/-1;display:flex;align-items:baseline;gap:4px 24px;flex-wrap:wrap;max-width:none;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
-.intro p:first-child{margin:0}
-#letter-en{scroll-margin-top:calc(var(--nav) + 16px);border-top:1px solid var(--line);padding-top:24px;margin-top:32px}
-#letter-en h2{font-family:Georgia,"Times New Roman",serif;line-height:1.3}
-#letter-en .translation{font:clamp(18px,1.45vw,22px)/1.62 Georgia,"Times New Roman",serif;white-space:pre-line;text-wrap:pretty}
-@media(max-width:730px){
-.mast{grid-template-columns:1fr;gap:18px;padding:4px 0 14px}
-.dedication{font-size:16px;max-width:none}
-.story-en{padding-top:18px;border-top:1px solid var(--line)}
-.story-en h2{margin-bottom:8px}
-.story-en a{margin-top:9px}
-.intro{font-size:14px}
-}
-@media print{.story-en a{display:none}#letter-en .translation,.story-en,.dedication{font-size:12pt}#letter-en{break-before:page;border:0}}
 </style></head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
 <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1"/></symbol>
 </svg>
-<header class="wrap mast">
-<div class="album-title"><h1 aria-label="آلبوم باباعلی"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -1294 3854 1930" aria-hidden="true"><g fill="#185663" stroke="none"><path d="M511 -335Q515 -345 519.5 -355.5Q524 -366 529 -376Q530 -328 530.5 -279.5Q531 -231 529 -184Q507 -201 500.5 -227.5Q494 -254 498.0 -283.0Q502 -312 511 -335ZM166 -347Q174 -360 181.0 -374.0Q188 -388 196 -401Q202 -410 208.0 -417.5Q214 -425 224 -429Q219 -419 214.0 -407.5Q209 -396 204 -385Q190 -355 174.5 -324.5Q159 -294 148 -263Q136 -228 127.5 -193.0Q119 -158 112 -122Q108 -103 105.5 -84.0Q103 -65 104 -46Q105 -36 107.5 -27.0Q110 -18 112 -9Q115 3 119.0 15.0Q123 27 131 37Q139 48 151.0 56.5Q163 65 173 74Q180 80 186.0 88.0Q192 96 200 100Q204 101 208.5 101.5Q213 102 217 104Q238 109 258 112Q272 114 286.0 116.0Q300 118 314 118Q373 117 429.5 93.0Q486 69 529 28Q530 46 530.0 63.5Q530 81 530 99Q530 106 530.5 115.0Q531 124 529 130Q527 136 521.5 141.5Q516 147 512 152Q500 165 487.5 177.5Q475 190 462 201Q447 214 430.5 225.0Q414 236 397 246Q374 260 348.5 270.0Q323 280 295 282Q275 284 253.5 281.5Q232 279 212 275Q177 268 146.0 250.0Q115 232 96 201Q91 193 87.5 184.0Q84 175 80 167Q76 156 71.5 146.0Q67 136 64 126Q57 99 56.5 71.5Q56 44 57 17Q60 -49 76.0 -115.0Q92 -181 116 -243Q127 -270 139.0 -296.0Q151 -322 166 -347Z"/><path d="M579 -623Q579 -642 581.0 -660.5Q583 -679 586 -697Q588 -715 591.0 -733.0Q594 -751 599 -769Q608 -794 619.5 -818.5Q631 -843 643 -867Q648 -879 653.0 -892.0Q658 -905 664 -915Q666 -910 665.0 -905.5Q664 -901 663 -895Q661 -884 658.5 -873.0Q656 -862 653 -850Q648 -822 644.0 -791.0Q640 -760 646 -731Q648 -718 653.5 -704.0Q659 -690 668 -680Q678 -669 693.5 -661.0Q709 -653 723 -647Q726 -568 723 -488Q695 -482 667.5 -492.0Q640 -502 615 -513Q608 -507 602.0 -498.5Q596 -490 592 -481Q583 -464 576.5 -446.0Q570 -428 568 -409Q566 -398 567.0 -385.5Q568 -373 573 -362Q580 -346 592.5 -334.0Q605 -322 618.5 -310.5Q632 -299 643.0 -286.0Q654 -273 659 -255Q669 -222 664.0 -187.5Q659 -153 651 -121Q644 -93 636.0 -66.0Q628 -39 617 -13Q598 29 573.5 68.5Q549 108 519 143Q518 125 518.5 106.0Q519 87 519 69Q519 63 518.0 53.5Q517 44 519 38Q521 35 524.5 32.0Q528 29 530 27Q535 21 540.5 15.5Q546 10 551 4Q567 -15 584.5 -40.5Q602 -66 603 -93Q604 -112 594.0 -126.0Q584 -140 569.0 -151.0Q554 -162 542 -172Q536 -177 528.5 -182.5Q521 -188 519 -195Q518 -198 518.5 -202.5Q519 -207 519 -210Q519 -218 519.0 -226.5Q519 -235 519 -243Q519 -262 519.0 -280.5Q519 -299 519 -318Q519 -327 518.0 -336.5Q517 -346 519 -354Q521 -363 526.5 -372.5Q532 -382 536 -390Q544 -408 551.5 -425.0Q559 -442 565 -460Q569 -476 572.5 -492.0Q576 -508 578 -524Q580 -549 579.0 -574.0Q578 -599 579 -623Z"/><path d="M713 -639Q713 -644 713 -651Q720 -649 728.0 -647.5Q736 -646 743 -648Q752 -651 759.5 -660.5Q767 -670 771 -678Q779 -691 782.0 -706.5Q785 -722 791 -736Q801 -759 815.5 -782.5Q830 -806 848.5 -826.0Q867 -846 892 -856Q900 -859 909.0 -860.5Q918 -862 927 -863Q944 -864 958.0 -861.0Q972 -858 986 -847Q989 -845 993.0 -842.0Q997 -839 999 -836Q1004 -828 1000.5 -817.0Q997 -806 986 -805Q981 -805 976.5 -806.5Q972 -808 967 -810Q959 -812 951.0 -814.5Q943 -817 935 -819Q906 -823 879.5 -812.5Q853 -802 834 -780Q822 -765 818.5 -745.5Q815 -726 818 -707Q819 -702 820.0 -696.0Q821 -690 824 -686Q832 -673 846.5 -666.0Q861 -659 874 -655Q882 -653 890.5 -650.0Q899 -647 906 -648Q912 -649 917.0 -652.0Q922 -655 927 -657Q940 -663 953.0 -668.5Q966 -674 976 -684Q983 -690 988.5 -699.0Q994 -708 1000 -716Q1001 -718 1002.5 -720.0Q1004 -722 1005 -723Q1007 -725 1009.5 -724.5Q1012 -724 1013 -724Q1005 -719 1002.0 -708.5Q999 -698 994 -689Q988 -678 980.5 -668.0Q973 -658 966 -647Q962 -640 958.0 -633.0Q954 -626 949 -619Q939 -605 926.5 -593.0Q914 -581 902 -569Q869 -537 828.5 -515.0Q788 -493 742 -489Q735 -488 727.5 -487.5Q720 -487 713 -487Q711 -525 712.0 -563.0Q713 -601 713 -639Z"/><path d="M1070 -484Q1078 -516 1092.0 -544.5Q1106 -573 1120 -603Q1124 -613 1129.0 -622.5Q1134 -632 1138 -642Q1140 -647 1141.5 -650.0Q1143 -653 1147 -656Q1147 -648 1144.5 -640.0Q1142 -632 1140 -624Q1136 -610 1133.0 -596.5Q1130 -583 1127 -569Q1119 -529 1113.0 -489.5Q1107 -450 1103 -409Q1100 -384 1097.0 -357.5Q1094 -331 1097 -306Q1100 -283 1107.5 -260.0Q1115 -237 1130.5 -220.0Q1146 -203 1172 -199Q1180 -197 1187.0 -197.5Q1194 -198 1202 -199Q1203 -181 1202.5 -163.0Q1202 -145 1202 -127Q1202 -120 1203.0 -111.0Q1204 -102 1202 -95Q1199 -87 1191.0 -79.5Q1183 -72 1178 -66Q1171 -61 1163.5 -55.5Q1156 -50 1148 -47Q1137 -42 1126 -41Q1102 -39 1084.0 -50.5Q1066 -62 1054.0 -81.0Q1042 -100 1036 -120Q1026 -154 1028.0 -190.5Q1030 -227 1034 -261Q1040 -317 1048.5 -373.0Q1057 -429 1070 -484Z"/><path d="M1129 182Q1142 169 1156.0 155.0Q1170 141 1181 127Q1202 135 1220.5 147.5Q1239 160 1256 175Q1262 180 1269.0 187.0Q1276 194 1277 202Q1278 209 1275.0 217.0Q1272 225 1268 231Q1259 248 1247.0 265.5Q1235 283 1221 297Q1215 303 1204.5 312.0Q1194 321 1185 321Q1179 320 1172.5 314.5Q1166 309 1161 305Q1147 294 1133.0 284.0Q1119 274 1103 265Q1098 261 1090.0 256.5Q1082 252 1080 246Q1078 240 1081.0 234.0Q1084 228 1087 224Q1095 212 1107.0 202.0Q1119 192 1129 182Z"/><path d="M1192 -186Q1192 -191 1193 -198Q1223 -204 1240 -230Q1246 -238 1249.5 -247.5Q1253 -257 1259 -264L1262 -262Q1262 -239 1256.0 -216.5Q1250 -194 1242 -173Q1233 -149 1221.0 -125.5Q1209 -102 1192 -83Q1191 -108 1191.5 -134.0Q1192 -160 1192 -186Z"/><path d="M1584 -484Q1592 -516 1606.0 -544.5Q1620 -573 1634 -603Q1638 -613 1643.0 -622.5Q1648 -632 1652 -642Q1654 -647 1655.5 -650.0Q1657 -653 1661 -656Q1661 -648 1658.5 -640.0Q1656 -632 1654 -624Q1650 -610 1647.0 -596.5Q1644 -583 1641 -569Q1633 -529 1627.0 -489.5Q1621 -450 1617 -409Q1614 -384 1611.0 -357.5Q1608 -331 1611 -306Q1614 -283 1621.5 -260.0Q1629 -237 1644.5 -220.0Q1660 -203 1686 -199Q1694 -197 1701.0 -197.5Q1708 -198 1716 -199Q1717 -181 1716.5 -163.0Q1716 -145 1716 -127Q1716 -120 1717.0 -111.0Q1718 -102 1716 -95Q1713 -87 1705.0 -79.5Q1697 -72 1692 -66Q1685 -61 1677.5 -55.5Q1670 -50 1662 -47Q1651 -42 1640 -41Q1616 -39 1598.0 -50.5Q1580 -62 1568.0 -81.0Q1556 -100 1550 -120Q1540 -154 1542.0 -190.5Q1544 -227 1548 -261Q1554 -317 1562.5 -373.0Q1571 -429 1584 -484Z"/><path d="M1643 182Q1656 169 1670.0 155.0Q1684 141 1695 127Q1716 135 1734.5 147.5Q1753 160 1770 175Q1776 180 1783.0 187.0Q1790 194 1791 202Q1792 209 1789.0 217.0Q1786 225 1782 231Q1773 248 1761.0 265.5Q1749 283 1735 297Q1729 303 1718.5 312.0Q1708 321 1699 321Q1693 320 1686.5 314.5Q1680 309 1675 305Q1661 294 1647.0 284.0Q1633 274 1617 265Q1612 261 1604.0 256.5Q1596 252 1594 246Q1592 240 1595.0 234.0Q1598 228 1601 224Q1609 212 1621.0 202.0Q1633 192 1643 182Z"/><path d="M1706 -186Q1706 -191 1707 -198Q1737 -204 1754 -230Q1760 -238 1763.5 -247.5Q1767 -257 1773 -264L1776 -262Q1776 -239 1770.0 -216.5Q1764 -194 1756 -173Q1747 -149 1735.0 -125.5Q1723 -102 1706 -83Q1705 -108 1705.5 -134.0Q1706 -160 1706 -186Z"/><path d="M2017 84Q2017 61 2019.0 38.0Q2021 15 2023 -8Q2032 -90 2052.5 -169.5Q2073 -249 2112 -322Q2132 -359 2159.0 -395.0Q2186 -431 2220 -458Q2232 -468 2246.0 -477.0Q2260 -486 2274 -494Q2285 -500 2296.0 -507.0Q2307 -514 2315 -524Q2323 -533 2329.0 -543.0Q2335 -553 2343 -562Q2350 -572 2357.5 -581.0Q2365 -590 2371 -599Q2378 -610 2386.5 -623.0Q2395 -636 2407 -641Q2414 -644 2422.5 -643.5Q2431 -643 2438 -642Q2453 -640 2472.5 -634.5Q2492 -629 2507.5 -618.5Q2523 -608 2524 -589Q2526 -571 2517.5 -553.5Q2509 -536 2500 -521Q2485 -497 2469.5 -473.0Q2454 -449 2426 -437Q2416 -433 2404.5 -430.5Q2393 -428 2382 -425Q2360 -420 2336.5 -414.5Q2313 -409 2291 -402Q2275 -397 2259.0 -390.5Q2243 -384 2228 -376Q2221 -372 2214.5 -367.0Q2208 -362 2201 -358Q2185 -348 2170.0 -336.0Q2155 -324 2143 -310Q2126 -291 2115.0 -268.5Q2104 -246 2095 -223Q2084 -190 2078.5 -155.0Q2073 -120 2070 -85Q2067 -61 2064.5 -37.5Q2062 -14 2061 10Q2060 19 2059.0 28.0Q2058 37 2057 46Q2054 92 2050.5 138.0Q2047 184 2045 231Q2044 256 2046.0 281.5Q2048 307 2049 333Q2050 348 2050.0 363.0Q2050 378 2049 393Q2048 401 2047.0 409.5Q2046 418 2045 426Q2044 454 2045.0 482.0Q2046 510 2047 538Q2048 549 2047.0 560.5Q2046 572 2047 584Q2047 589 2047.0 592.5Q2047 596 2045 600Q2040 600 2035 599Q2034 593 2033.0 586.0Q2032 579 2031 572Q2029 549 2028.0 526.0Q2027 503 2025 480Q2022 439 2019.0 398.0Q2016 357 2016 316Q2016 299 2018.5 282.0Q2021 265 2021 248Q2020 220 2020.5 192.0Q2021 164 2020 136Q2020 123 2018.5 110.0Q2017 97 2017 84Z"/><path d="M2767 -78Q2767 -70 2766.5 -64.0Q2766 -58 2758 -53Q2750 -48 2739.5 -48.0Q2729 -48 2720 -46Q2714 -44 2707.5 -41.0Q2701 -38 2694 -36Q2676 -30 2657.0 -24.5Q2638 -19 2620 -11Q2608 -6 2595.5 1.5Q2583 9 2569 8Q2569 8 2568.0 5.5Q2567 3 2567 3Q2567 3 2568.0 0.0Q2569 -3 2569 -4Q2582 -4 2591 -10Q2598 -14 2604.0 -20.0Q2610 -26 2617 -30Q2627 -36 2637.0 -40.5Q2647 -45 2656 -50Q2667 -56 2675.5 -65.0Q2684 -74 2694 -81Q2700 -86 2707.5 -89.5Q2715 -93 2721 -98Q2734 -107 2745.0 -118.5Q2756 -130 2766 -141Q2767 -126 2767.0 -110.0Q2767 -94 2767 -78ZM2767 -211Q2767 -201 2766 -191Q2754 -190 2740.0 -189.5Q2726 -189 2715 -194Q2697 -203 2687.5 -220.0Q2678 -237 2670 -253Q2682 -275 2693.0 -298.0Q2704 -321 2715 -344Q2724 -362 2735.0 -377.0Q2746 -392 2765 -399Q2768 -383 2767.5 -365.0Q2767 -347 2767 -330Q2767 -300 2767.0 -270.5Q2767 -241 2767 -211Z"/><path d="M2915 -66Q2928 -79 2942.0 -93.0Q2956 -107 2967 -121Q2988 -113 3006.5 -100.5Q3025 -88 3042 -73Q3048 -68 3055.0 -61.0Q3062 -54 3063 -46Q3064 -39 3061.0 -31.0Q3058 -23 3054 -17Q3045 0 3033.0 17.5Q3021 35 3007 49Q3001 55 2990.5 64.0Q2980 73 2971 73Q2965 72 2958.5 66.5Q2952 61 2947 57Q2933 46 2919.0 36.0Q2905 26 2889 17Q2884 13 2876.0 8.5Q2868 4 2866 -2Q2864 -8 2867.0 -14.0Q2870 -20 2873 -24Q2881 -36 2893.0 -46.0Q2905 -56 2915 -66Z"/><path d="M2751 -375Q2751 -379 2751.0 -383.5Q2751 -388 2751 -392Q2762 -398 2774.5 -400.0Q2787 -402 2799 -397Q2809 -393 2818.5 -383.5Q2828 -374 2835 -365Q2846 -353 2847.5 -337.5Q2849 -322 2852 -307Q2855 -305 2858.0 -303.5Q2861 -302 2865 -302Q2866 -302 2867.5 -303.0Q2869 -304 2871 -304Q2874 -310 2878.0 -317.0Q2882 -324 2887 -330Q2893 -339 2900.5 -346.0Q2908 -353 2914 -362Q2918 -368 2921.5 -374.5Q2925 -381 2928 -387Q2928 -376 2928.0 -364.0Q2928 -352 2928 -341Q2928 -336 2928.5 -330.0Q2929 -324 2928 -320Q2925 -313 2918.0 -307.5Q2911 -302 2906 -296Q2899 -288 2894.0 -278.5Q2889 -269 2883 -261Q2877 -253 2869.5 -246.0Q2862 -239 2857 -231Q2843 -211 2832.5 -187.5Q2822 -164 2811 -143Q2805 -130 2798.5 -117.0Q2792 -104 2785 -92Q2781 -82 2775.0 -70.0Q2769 -58 2758 -53Q2757 -53 2755.0 -52.5Q2753 -52 2751 -52Q2750 -64 2750.5 -76.5Q2751 -89 2751 -102Q2751 -107 2750.0 -113.0Q2749 -119 2751 -124Q2754 -130 2761.0 -136.0Q2768 -142 2772 -148Q2777 -156 2781.0 -165.0Q2785 -174 2790 -182Q2788 -184 2787.0 -185.5Q2786 -187 2784 -189Q2781 -190 2778.0 -189.5Q2775 -189 2772 -189Q2767 -189 2761.5 -189.5Q2756 -190 2751 -191Q2750 -208 2750.5 -225.0Q2751 -242 2751 -260Q2751 -288 2751.0 -317.0Q2751 -346 2751 -375Z"/><path d="M3062 -637Q3062 -646 3062.5 -655.5Q3063 -665 3065 -673Q3067 -681 3070.5 -688.0Q3074 -695 3075 -703Q3078 -718 3077.0 -732.5Q3076 -747 3080 -761Q3087 -780 3097.5 -797.5Q3108 -815 3115 -834Q3117 -840 3119.0 -847.0Q3121 -854 3123 -861Q3126 -870 3130.0 -878.0Q3134 -886 3135 -896Q3136 -896 3139.0 -896.0Q3142 -896 3144 -896Q3144 -895 3145.0 -894.0Q3146 -893 3146 -892Q3147 -890 3146.0 -887.0Q3145 -884 3145 -881Q3145 -874 3145.5 -866.0Q3146 -858 3144 -851Q3143 -845 3139.5 -839.5Q3136 -834 3134 -828Q3132 -819 3132.0 -809.5Q3132 -800 3132 -790Q3132 -773 3132.0 -755.5Q3132 -738 3132 -720Q3132 -710 3132.5 -699.0Q3133 -688 3131 -678Q3129 -666 3124.0 -655.0Q3119 -644 3118 -632Q3116 -608 3118.5 -583.5Q3121 -559 3117 -535Q3115 -521 3107.5 -508.5Q3100 -496 3095 -483Q3092 -475 3090.0 -467.5Q3088 -460 3086 -453Q3079 -436 3070.0 -417.0Q3061 -398 3049 -383Q3042 -376 3034.5 -368.5Q3027 -361 3020 -354Q3014 -348 3007.0 -342.0Q3000 -336 2991 -334Q2982 -332 2971.5 -334.5Q2961 -337 2953 -339Q2942 -331 2932.0 -322.0Q2922 -313 2912 -305Q2912 -314 2912.0 -323.0Q2912 -332 2912 -341Q2912 -345 2911.5 -349.5Q2911 -354 2912 -358Q2914 -364 2918.0 -370.0Q2922 -376 2925 -381Q2929 -390 2933.0 -398.5Q2937 -407 2943 -415Q2948 -422 2955.0 -428.0Q2962 -434 2969 -441Q2992 -428 3015.5 -432.0Q3039 -436 3055 -460Q3063 -472 3062.5 -487.5Q3062 -503 3062 -517Q3062 -547 3062.0 -577.0Q3062 -607 3062 -637Z"/><path d="M3170 -609 3150 -618Q3177 -674 3211.0 -714.0Q3245 -754 3284 -754Q3308 -754 3354.5 -744.0Q3401 -734 3471 -734Q3533 -734 3584.5 -746.0Q3636 -758 3678 -793L3691 -782Q3647 -723 3596.0 -690.5Q3545 -658 3494.5 -645.0Q3444 -632 3401 -632Q3352 -632 3322.5 -636.5Q3293 -641 3272.5 -645.5Q3252 -650 3229 -650Q3211 -650 3198.5 -640.5Q3186 -631 3170 -609Z"/><path d="M3405 -518Q3410 -532 3415.5 -547.0Q3421 -562 3428 -575Q3429 -572 3429.5 -569.5Q3430 -567 3430 -563Q3426 -533 3418.0 -503.5Q3410 -474 3408 -443Q3404 -385 3401.5 -327.0Q3399 -269 3391.0 -211.5Q3383 -154 3364 -98Q3356 -73 3345.5 -45.5Q3335 -18 3319 4Q3319 -5 3322.0 -16.0Q3325 -27 3328 -36Q3332 -57 3336.0 -78.0Q3340 -99 3342 -120Q3346 -164 3345.0 -208.0Q3344 -252 3344.0 -296.5Q3344 -341 3352 -385Q3359 -421 3376.0 -452.5Q3393 -484 3405 -518Z"/></g></svg></h1>
-<p class="dedication">پدربزرگم، باباعلی، این آلبوم را روز تولدم به من هدیه داد. چند سال بعد، او را از دست دادم. سال‌ها گذشت تا سرانجام توانستم این دست‌نوشته‌ها را به یاد باباعلی اینجا منتشر کنم.</p></div>
-<section class="story-en" lang="en" dir="ltr" aria-labelledby="album-en"><h2 id="album-en">Baba Ali’s Album</h2>
-<p>My grandfather, Baba Ali, gave me this album on my birthday. I lost him a few years later. Now, after all these years, I can finally share these handwritten pages in his memory.</p>
-<a href="#letter-en">Read Baba Ali’s letter in English ↓</a></section>
-<div class="intro"><p>۴۳ تصویر از میان ۷۴ فایل · نسخهٔ وب</p>
-<p><span class="guess">[واژه؟]</span> خوانش احتمالی را نشان می‌دهد و <span class="gap">[ناخوانا]</span> جای یک یا چند واژهٔ خوانده‌نشده است. نام‌ها، تاریخ‌ها و رقم‌ها را با تصویر بسنجید.</p></div>
-</header>
+<header id="top" class="cover">
+<div class="collage" aria-hidden="true"><div class="paper blue"><div><img alt="" data-art="70"></div></div><div class="paper cream"><div><img alt="" data-art="32"></div></div><div class="paper hand"><div><img alt="" data-art="44"></div></div><div class="paper stamp"><div><img alt="" data-art="38"></div></div></div>
+<div class="mast">
+<h1 aria-label="آلبوم باباعلی"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -1294 3854 1930" aria-hidden="true"><g fill="#113f40" stroke="none"><path d="M511 -335Q515 -345 519.5 -355.5Q524 -366 529 -376Q530 -328 530.5 -279.5Q531 -231 529 -184Q507 -201 500.5 -227.5Q494 -254 498.0 -283.0Q502 -312 511 -335ZM166 -347Q174 -360 181.0 -374.0Q188 -388 196 -401Q202 -410 208.0 -417.5Q214 -425 224 -429Q219 -419 214.0 -407.5Q209 -396 204 -385Q190 -355 174.5 -324.5Q159 -294 148 -263Q136 -228 127.5 -193.0Q119 -158 112 -122Q108 -103 105.5 -84.0Q103 -65 104 -46Q105 -36 107.5 -27.0Q110 -18 112 -9Q115 3 119.0 15.0Q123 27 131 37Q139 48 151.0 56.5Q163 65 173 74Q180 80 186.0 88.0Q192 96 200 100Q204 101 208.5 101.5Q213 102 217 104Q238 109 258 112Q272 114 286.0 116.0Q300 118 314 118Q373 117 429.5 93.0Q486 69 529 28Q530 46 530.0 63.5Q530 81 530 99Q530 106 530.5 115.0Q531 124 529 130Q527 136 521.5 141.5Q516 147 512 152Q500 165 487.5 177.5Q475 190 462 201Q447 214 430.5 225.0Q414 236 397 246Q374 260 348.5 270.0Q323 280 295 282Q275 284 253.5 281.5Q232 279 212 275Q177 268 146.0 250.0Q115 232 96 201Q91 193 87.5 184.0Q84 175 80 167Q76 156 71.5 146.0Q67 136 64 126Q57 99 56.5 71.5Q56 44 57 17Q60 -49 76.0 -115.0Q92 -181 116 -243Q127 -270 139.0 -296.0Q151 -322 166 -347Z"/><path d="M579 -623Q579 -642 581.0 -660.5Q583 -679 586 -697Q588 -715 591.0 -733.0Q594 -751 599 -769Q608 -794 619.5 -818.5Q631 -843 643 -867Q648 -879 653.0 -892.0Q658 -905 664 -915Q666 -910 665.0 -905.5Q664 -901 663 -895Q661 -884 658.5 -873.0Q656 -862 653 -850Q648 -822 644.0 -791.0Q640 -760 646 -731Q648 -718 653.5 -704.0Q659 -690 668 -680Q678 -669 693.5 -661.0Q709 -653 723 -647Q726 -568 723 -488Q695 -482 667.5 -492.0Q640 -502 615 -513Q608 -507 602.0 -498.5Q596 -490 592 -481Q583 -464 576.5 -446.0Q570 -428 568 -409Q566 -398 567.0 -385.5Q568 -373 573 -362Q580 -346 592.5 -334.0Q605 -322 618.5 -310.5Q632 -299 643.0 -286.0Q654 -273 659 -255Q669 -222 664.0 -187.5Q659 -153 651 -121Q644 -93 636.0 -66.0Q628 -39 617 -13Q598 29 573.5 68.5Q549 108 519 143Q518 125 518.5 106.0Q519 87 519 69Q519 63 518.0 53.5Q517 44 519 38Q521 35 524.5 32.0Q528 29 530 27Q535 21 540.5 15.5Q546 10 551 4Q567 -15 584.5 -40.5Q602 -66 603 -93Q604 -112 594.0 -126.0Q584 -140 569.0 -151.0Q554 -162 542 -172Q536 -177 528.5 -182.5Q521 -188 519 -195Q518 -198 518.5 -202.5Q519 -207 519 -210Q519 -218 519.0 -226.5Q519 -235 519 -243Q519 -262 519.0 -280.5Q519 -299 519 -318Q519 -327 518.0 -336.5Q517 -346 519 -354Q521 -363 526.5 -372.5Q532 -382 536 -390Q544 -408 551.5 -425.0Q559 -442 565 -460Q569 -476 572.5 -492.0Q576 -508 578 -524Q580 -549 579.0 -574.0Q578 -599 579 -623Z"/><path d="M713 -639Q713 -644 713 -651Q720 -649 728.0 -647.5Q736 -646 743 -648Q752 -651 759.5 -660.5Q767 -670 771 -678Q779 -691 782.0 -706.5Q785 -722 791 -736Q801 -759 815.5 -782.5Q830 -806 848.5 -826.0Q867 -846 892 -856Q900 -859 909.0 -860.5Q918 -862 927 -863Q944 -864 958.0 -861.0Q972 -858 986 -847Q989 -845 993.0 -842.0Q997 -839 999 -836Q1004 -828 1000.5 -817.0Q997 -806 986 -805Q981 -805 976.5 -806.5Q972 -808 967 -810Q959 -812 951.0 -814.5Q943 -817 935 -819Q906 -823 879.5 -812.5Q853 -802 834 -780Q822 -765 818.5 -745.5Q815 -726 818 -707Q819 -702 820.0 -696.0Q821 -690 824 -686Q832 -673 846.5 -666.0Q861 -659 874 -655Q882 -653 890.5 -650.0Q899 -647 906 -648Q912 -649 917.0 -652.0Q922 -655 927 -657Q940 -663 953.0 -668.5Q966 -674 976 -684Q983 -690 988.5 -699.0Q994 -708 1000 -716Q1001 -718 1002.5 -720.0Q1004 -722 1005 -723Q1007 -725 1009.5 -724.5Q1012 -724 1013 -724Q1005 -719 1002.0 -708.5Q999 -698 994 -689Q988 -678 980.5 -668.0Q973 -658 966 -647Q962 -640 958.0 -633.0Q954 -626 949 -619Q939 -605 926.5 -593.0Q914 -581 902 -569Q869 -537 828.5 -515.0Q788 -493 742 -489Q735 -488 727.5 -487.5Q720 -487 713 -487Q711 -525 712.0 -563.0Q713 -601 713 -639Z"/><path d="M1070 -484Q1078 -516 1092.0 -544.5Q1106 -573 1120 -603Q1124 -613 1129.0 -622.5Q1134 -632 1138 -642Q1140 -647 1141.5 -650.0Q1143 -653 1147 -656Q1147 -648 1144.5 -640.0Q1142 -632 1140 -624Q1136 -610 1133.0 -596.5Q1130 -583 1127 -569Q1119 -529 1113.0 -489.5Q1107 -450 1103 -409Q1100 -384 1097.0 -357.5Q1094 -331 1097 -306Q1100 -283 1107.5 -260.0Q1115 -237 1130.5 -220.0Q1146 -203 1172 -199Q1180 -197 1187.0 -197.5Q1194 -198 1202 -199Q1203 -181 1202.5 -163.0Q1202 -145 1202 -127Q1202 -120 1203.0 -111.0Q1204 -102 1202 -95Q1199 -87 1191.0 -79.5Q1183 -72 1178 -66Q1171 -61 1163.5 -55.5Q1156 -50 1148 -47Q1137 -42 1126 -41Q1102 -39 1084.0 -50.5Q1066 -62 1054.0 -81.0Q1042 -100 1036 -120Q1026 -154 1028.0 -190.5Q1030 -227 1034 -261Q1040 -317 1048.5 -373.0Q1057 -429 1070 -484Z"/><path d="M1129 182Q1142 169 1156.0 155.0Q1170 141 1181 127Q1202 135 1220.5 147.5Q1239 160 1256 175Q1262 180 1269.0 187.0Q1276 194 1277 202Q1278 209 1275.0 217.0Q1272 225 1268 231Q1259 248 1247.0 265.5Q1235 283 1221 297Q1215 303 1204.5 312.0Q1194 321 1185 321Q1179 320 1172.5 314.5Q1166 309 1161 305Q1147 294 1133.0 284.0Q1119 274 1103 265Q1098 261 1090.0 256.5Q1082 252 1080 246Q1078 240 1081.0 234.0Q1084 228 1087 224Q1095 212 1107.0 202.0Q1119 192 1129 182Z"/><path d="M1192 -186Q1192 -191 1193 -198Q1223 -204 1240 -230Q1246 -238 1249.5 -247.5Q1253 -257 1259 -264L1262 -262Q1262 -239 1256.0 -216.5Q1250 -194 1242 -173Q1233 -149 1221.0 -125.5Q1209 -102 1192 -83Q1191 -108 1191.5 -134.0Q1192 -160 1192 -186Z"/><path d="M1584 -484Q1592 -516 1606.0 -544.5Q1620 -573 1634 -603Q1638 -613 1643.0 -622.5Q1648 -632 1652 -642Q1654 -647 1655.5 -650.0Q1657 -653 1661 -656Q1661 -648 1658.5 -640.0Q1656 -632 1654 -624Q1650 -610 1647.0 -596.5Q1644 -583 1641 -569Q1633 -529 1627.0 -489.5Q1621 -450 1617 -409Q1614 -384 1611.0 -357.5Q1608 -331 1611 -306Q1614 -283 1621.5 -260.0Q1629 -237 1644.5 -220.0Q1660 -203 1686 -199Q1694 -197 1701.0 -197.5Q1708 -198 1716 -199Q1717 -181 1716.5 -163.0Q1716 -145 1716 -127Q1716 -120 1717.0 -111.0Q1718 -102 1716 -95Q1713 -87 1705.0 -79.5Q1697 -72 1692 -66Q1685 -61 1677.5 -55.5Q1670 -50 1662 -47Q1651 -42 1640 -41Q1616 -39 1598.0 -50.5Q1580 -62 1568.0 -81.0Q1556 -100 1550 -120Q1540 -154 1542.0 -190.5Q1544 -227 1548 -261Q1554 -317 1562.5 -373.0Q1571 -429 1584 -484Z"/><path d="M1643 182Q1656 169 1670.0 155.0Q1684 141 1695 127Q1716 135 1734.5 147.5Q1753 160 1770 175Q1776 180 1783.0 187.0Q1790 194 1791 202Q1792 209 1789.0 217.0Q1786 225 1782 231Q1773 248 1761.0 265.5Q1749 283 1735 297Q1729 303 1718.5 312.0Q1708 321 1699 321Q1693 320 1686.5 314.5Q1680 309 1675 305Q1661 294 1647.0 284.0Q1633 274 1617 265Q1612 261 1604.0 256.5Q1596 252 1594 246Q1592 240 1595.0 234.0Q1598 228 1601 224Q1609 212 1621.0 202.0Q1633 192 1643 182Z"/><path d="M1706 -186Q1706 -191 1707 -198Q1737 -204 1754 -230Q1760 -238 1763.5 -247.5Q1767 -257 1773 -264L1776 -262Q1776 -239 1770.0 -216.5Q1764 -194 1756 -173Q1747 -149 1735.0 -125.5Q1723 -102 1706 -83Q1705 -108 1705.5 -134.0Q1706 -160 1706 -186Z"/><path d="M2017 84Q2017 61 2019.0 38.0Q2021 15 2023 -8Q2032 -90 2052.5 -169.5Q2073 -249 2112 -322Q2132 -359 2159.0 -395.0Q2186 -431 2220 -458Q2232 -468 2246.0 -477.0Q2260 -486 2274 -494Q2285 -500 2296.0 -507.0Q2307 -514 2315 -524Q2323 -533 2329.0 -543.0Q2335 -553 2343 -562Q2350 -572 2357.5 -581.0Q2365 -590 2371 -599Q2378 -610 2386.5 -623.0Q2395 -636 2407 -641Q2414 -644 2422.5 -643.5Q2431 -643 2438 -642Q2453 -640 2472.5 -634.5Q2492 -629 2507.5 -618.5Q2523 -608 2524 -589Q2526 -571 2517.5 -553.5Q2509 -536 2500 -521Q2485 -497 2469.5 -473.0Q2454 -449 2426 -437Q2416 -433 2404.5 -430.5Q2393 -428 2382 -425Q2360 -420 2336.5 -414.5Q2313 -409 2291 -402Q2275 -397 2259.0 -390.5Q2243 -384 2228 -376Q2221 -372 2214.5 -367.0Q2208 -362 2201 -358Q2185 -348 2170.0 -336.0Q2155 -324 2143 -310Q2126 -291 2115.0 -268.5Q2104 -246 2095 -223Q2084 -190 2078.5 -155.0Q2073 -120 2070 -85Q2067 -61 2064.5 -37.5Q2062 -14 2061 10Q2060 19 2059.0 28.0Q2058 37 2057 46Q2054 92 2050.5 138.0Q2047 184 2045 231Q2044 256 2046.0 281.5Q2048 307 2049 333Q2050 348 2050.0 363.0Q2050 378 2049 393Q2048 401 2047.0 409.5Q2046 418 2045 426Q2044 454 2045.0 482.0Q2046 510 2047 538Q2048 549 2047.0 560.5Q2046 572 2047 584Q2047 589 2047.0 592.5Q2047 596 2045 600Q2040 600 2035 599Q2034 593 2033.0 586.0Q2032 579 2031 572Q2029 549 2028.0 526.0Q2027 503 2025 480Q2022 439 2019.0 398.0Q2016 357 2016 316Q2016 299 2018.5 282.0Q2021 265 2021 248Q2020 220 2020.5 192.0Q2021 164 2020 136Q2020 123 2018.5 110.0Q2017 97 2017 84Z"/><path d="M2767 -78Q2767 -70 2766.5 -64.0Q2766 -58 2758 -53Q2750 -48 2739.5 -48.0Q2729 -48 2720 -46Q2714 -44 2707.5 -41.0Q2701 -38 2694 -36Q2676 -30 2657.0 -24.5Q2638 -19 2620 -11Q2608 -6 2595.5 1.5Q2583 9 2569 8Q2569 8 2568.0 5.5Q2567 3 2567 3Q2567 3 2568.0 0.0Q2569 -3 2569 -4Q2582 -4 2591 -10Q2598 -14 2604.0 -20.0Q2610 -26 2617 -30Q2627 -36 2637.0 -40.5Q2647 -45 2656 -50Q2667 -56 2675.5 -65.0Q2684 -74 2694 -81Q2700 -86 2707.5 -89.5Q2715 -93 2721 -98Q2734 -107 2745.0 -118.5Q2756 -130 2766 -141Q2767 -126 2767.0 -110.0Q2767 -94 2767 -78ZM2767 -211Q2767 -201 2766 -191Q2754 -190 2740.0 -189.5Q2726 -189 2715 -194Q2697 -203 2687.5 -220.0Q2678 -237 2670 -253Q2682 -275 2693.0 -298.0Q2704 -321 2715 -344Q2724 -362 2735.0 -377.0Q2746 -392 2765 -399Q2768 -383 2767.5 -365.0Q2767 -347 2767 -330Q2767 -300 2767.0 -270.5Q2767 -241 2767 -211Z"/><path d="M2915 -66Q2928 -79 2942.0 -93.0Q2956 -107 2967 -121Q2988 -113 3006.5 -100.5Q3025 -88 3042 -73Q3048 -68 3055.0 -61.0Q3062 -54 3063 -46Q3064 -39 3061.0 -31.0Q3058 -23 3054 -17Q3045 0 3033.0 17.5Q3021 35 3007 49Q3001 55 2990.5 64.0Q2980 73 2971 73Q2965 72 2958.5 66.5Q2952 61 2947 57Q2933 46 2919.0 36.0Q2905 26 2889 17Q2884 13 2876.0 8.5Q2868 4 2866 -2Q2864 -8 2867.0 -14.0Q2870 -20 2873 -24Q2881 -36 2893.0 -46.0Q2905 -56 2915 -66Z"/><path d="M2751 -375Q2751 -379 2751.0 -383.5Q2751 -388 2751 -392Q2762 -398 2774.5 -400.0Q2787 -402 2799 -397Q2809 -393 2818.5 -383.5Q2828 -374 2835 -365Q2846 -353 2847.5 -337.5Q2849 -322 2852 -307Q2855 -305 2858.0 -303.5Q2861 -302 2865 -302Q2866 -302 2867.5 -303.0Q2869 -304 2871 -304Q2874 -310 2878.0 -317.0Q2882 -324 2887 -330Q2893 -339 2900.5 -346.0Q2908 -353 2914 -362Q2918 -368 2921.5 -374.5Q2925 -381 2928 -387Q2928 -376 2928.0 -364.0Q2928 -352 2928 -341Q2928 -336 2928.5 -330.0Q2929 -324 2928 -320Q2925 -313 2918.0 -307.5Q2911 -302 2906 -296Q2899 -288 2894.0 -278.5Q2889 -269 2883 -261Q2877 -253 2869.5 -246.0Q2862 -239 2857 -231Q2843 -211 2832.5 -187.5Q2822 -164 2811 -143Q2805 -130 2798.5 -117.0Q2792 -104 2785 -92Q2781 -82 2775.0 -70.0Q2769 -58 2758 -53Q2757 -53 2755.0 -52.5Q2753 -52 2751 -52Q2750 -64 2750.5 -76.5Q2751 -89 2751 -102Q2751 -107 2750.0 -113.0Q2749 -119 2751 -124Q2754 -130 2761.0 -136.0Q2768 -142 2772 -148Q2777 -156 2781.0 -165.0Q2785 -174 2790 -182Q2788 -184 2787.0 -185.5Q2786 -187 2784 -189Q2781 -190 2778.0 -189.5Q2775 -189 2772 -189Q2767 -189 2761.5 -189.5Q2756 -190 2751 -191Q2750 -208 2750.5 -225.0Q2751 -242 2751 -260Q2751 -288 2751.0 -317.0Q2751 -346 2751 -375Z"/><path d="M3062 -637Q3062 -646 3062.5 -655.5Q3063 -665 3065 -673Q3067 -681 3070.5 -688.0Q3074 -695 3075 -703Q3078 -718 3077.0 -732.5Q3076 -747 3080 -761Q3087 -780 3097.5 -797.5Q3108 -815 3115 -834Q3117 -840 3119.0 -847.0Q3121 -854 3123 -861Q3126 -870 3130.0 -878.0Q3134 -886 3135 -896Q3136 -896 3139.0 -896.0Q3142 -896 3144 -896Q3144 -895 3145.0 -894.0Q3146 -893 3146 -892Q3147 -890 3146.0 -887.0Q3145 -884 3145 -881Q3145 -874 3145.5 -866.0Q3146 -858 3144 -851Q3143 -845 3139.5 -839.5Q3136 -834 3134 -828Q3132 -819 3132.0 -809.5Q3132 -800 3132 -790Q3132 -773 3132.0 -755.5Q3132 -738 3132 -720Q3132 -710 3132.5 -699.0Q3133 -688 3131 -678Q3129 -666 3124.0 -655.0Q3119 -644 3118 -632Q3116 -608 3118.5 -583.5Q3121 -559 3117 -535Q3115 -521 3107.5 -508.5Q3100 -496 3095 -483Q3092 -475 3090.0 -467.5Q3088 -460 3086 -453Q3079 -436 3070.0 -417.0Q3061 -398 3049 -383Q3042 -376 3034.5 -368.5Q3027 -361 3020 -354Q3014 -348 3007.0 -342.0Q3000 -336 2991 -334Q2982 -332 2971.5 -334.5Q2961 -337 2953 -339Q2942 -331 2932.0 -322.0Q2922 -313 2912 -305Q2912 -314 2912.0 -323.0Q2912 -332 2912 -341Q2912 -345 2911.5 -349.5Q2911 -354 2912 -358Q2914 -364 2918.0 -370.0Q2922 -376 2925 -381Q2929 -390 2933.0 -398.5Q2937 -407 2943 -415Q2948 -422 2955.0 -428.0Q2962 -434 2969 -441Q2992 -428 3015.5 -432.0Q3039 -436 3055 -460Q3063 -472 3062.5 -487.5Q3062 -503 3062 -517Q3062 -547 3062.0 -577.0Q3062 -607 3062 -637Z"/><path d="M3170 -609 3150 -618Q3177 -674 3211.0 -714.0Q3245 -754 3284 -754Q3308 -754 3354.5 -744.0Q3401 -734 3471 -734Q3533 -734 3584.5 -746.0Q3636 -758 3678 -793L3691 -782Q3647 -723 3596.0 -690.5Q3545 -658 3494.5 -645.0Q3444 -632 3401 -632Q3352 -632 3322.5 -636.5Q3293 -641 3272.5 -645.5Q3252 -650 3229 -650Q3211 -650 3198.5 -640.5Q3186 -631 3170 -609Z"/><path d="M3405 -518Q3410 -532 3415.5 -547.0Q3421 -562 3428 -575Q3429 -572 3429.5 -569.5Q3430 -567 3430 -563Q3426 -533 3418.0 -503.5Q3410 -474 3408 -443Q3404 -385 3401.5 -327.0Q3399 -269 3391.0 -211.5Q3383 -154 3364 -98Q3356 -73 3345.5 -45.5Q3335 -18 3319 4Q3319 -5 3322.0 -16.0Q3325 -27 3328 -36Q3332 -57 3336.0 -78.0Q3340 -99 3342 -120Q3346 -164 3345.0 -208.0Q3344 -252 3344.0 -296.5Q3344 -341 3352 -385Q3359 -421 3376.0 -452.5Q3393 -484 3405 -518Z"/></g></svg></h1>
+<h2 lang="en" dir="ltr" id="album-en">Baba Ali’s Album</h2>
+<div class="stories">
+<div class="story-fa"><p class="dedication">پدربزرگم، باباعلی، این آلبوم را روز تولدم به من هدیه داد. چند سال بعد، او را از دست دادم. سال‌ها گذشت تا سرانجام توانستم این دست‌نوشته‌ها را به یاد باباعلی اینجا منتشر کنم.</p><a href="#p9">خواندن نامهٔ باباعلی <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a></div>
+<div class="story-en" lang="en" dir="ltr"><p>My grandfather, Baba Ali, gave me this album on my birthday. I lost him a few years later. Now, after all these years, I can finally share these handwritten pages in his memory.</p><a href="#letter-en">Read the letter in English <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a></div>
+</div></div></header>
 <nav aria-label="ابزارهای آلبوم"><div class="wrap tools">
-<div class="options"><button class="primary" id="toc" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 6h13M3 12h13M3 18h13M20 6h1m-1 6h1m-1 6h1"/></svg>فهرست</button>
-<label class="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" dir="auto" placeholder="جست‌وجو در متن یا نام فایل" aria-label="جست‌وجو در متن یا نام فایل"></label><span id="count" role="status"></span></div>
-<div class="links"><button id="save" aria-label="دریافت متن همهٔ دست‌نوشته‌ها" title="دریافت متن همهٔ دست‌نوشته‌ها"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>دریافت همهٔ متن‌ها</span></button></div>
+<div class="options">
+<button id="toc" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg> فهرست <b>۴۳</b></button>
+<button id="gallery" aria-label="نگارخانه" aria-haspopup="dialog" title="نگارخانه"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>نگارخانه</span></button>
+</div>
+<label class="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" dir="auto" placeholder="جست‌وجو در متن یا نام فایل" aria-label="جست‌وجو در متن یا نام فایل"></label><span id="count" role="status"></span>
+<div class="links"><button id="guide" aria-haspopup="dialog" aria-label="راهنمای خواندن" title="راهنمای خواندن"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.3"/></svg><span>راهنما</span></button><button id="save" aria-label="دریافت متن همهٔ دست‌نوشته‌ها" title="دریافت متن همهٔ دست‌نوشته‌ها"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>دریافت متن‌ها</span></button>
+<a href="#top" aria-label="بازگشت به بالا" title="بازگشت به بالا"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></div>
 </div></nav>
+<dialog class="help" aria-labelledby="help-heading"><header><h2 id="help-heading">راهنمای خواندن</h2><button onclick="this.closest('dialog').close()" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header><div class="intro"><p>۴۳ تصویر از میان ۷۴ فایل · نسخهٔ وب</p>
+<p><span class="guess">[واژه؟]</span> خوانش احتمالی را نشان می‌دهد و <span class="gap">[ناخوانا]</span> جای یک یا چند واژهٔ خوانده‌نشده است. نام‌ها، تاریخ‌ها و رقم‌ها را با تصویر بسنجید.</p></div></dialog>
+<dialog class="gallery" aria-labelledby="gallery-heading"><header><h2 id="gallery-heading">نگارخانه</h2><button onclick="this.closest('dialog').close()" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header><div class="tiles"></div></dialog>
 <main class="wrap"><div id="empty" hidden><p>چیزی با این عبارت پیدا نشد.</p><button class="primary" id="clear">نمایش همه</button></div><article id="p9" data-files="9" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی یادداشت باباعلی برای مهران" type="button"><img alt="یادداشت باباعلی برای مهران" width="1125" height="1600" decoding="async" data-id="9"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image8.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۱</small><h2>یادداشت باباعلی برای مهران</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۱</small><h2>یادداشت باباعلی برای مهران</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">به نام خدا
 خط‌هایی که در این آلبوم ملاحظه می‌فرمایید خط دو نفر از عموهایم به نام آقایان میرزا ابراهیم برومند متخلص به کاتب، مدیر مدرسهٔ صداقت اردبیل و کربلائی عزیزعلی خرّم، خواروبارفروش محلهٔ ملاهادی اردبیل می‌باشد که بین هشتاد تا نود سال قبل نوشته شده و من آن‌ها را در این آلبوم قرار داده و در شب سالگرد تولد نوهٔ عزیزم آقای مهران مظفری که مشتاق خط و خط‌نویسی است به عنوان یادگار به ایشان تقدیم نمودم. باشد که سالیان دراز هر وقت آن‌ها را دید یادی هم از باباعلی‌اش بکند.
@@ -197,7 +274,7 @@ Ali Akhtarian
 <article id="p34" data-files="71" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی شجره‌نامهٔ علی اختریان" type="button"><img alt="شجره‌نامهٔ علی اختریان" width="1809" height="2350" decoding="async" data-id="71"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image0-3.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۲</small><h2>شجره‌نامهٔ علی اختریان</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۲</small><h2>شجره‌نامهٔ علی اختریان</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">شجره‌نامهٔ اصل و نسب اینجانب علی اختریان که به سلاطین صفوی مربوط می‌شود
 «جدّ بزرگوارمان شیخ صفی‌الدین اردبیلی بوده است»
@@ -227,7 +304,7 @@ Ali Akhtarian
 <article id="p6" data-files="39" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی روی پاکت پستی" type="button"><img alt="روی پاکت پستی" width="1649" height="2350" decoding="async" data-id="39"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image5(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۳</small><h2>روی پاکت پستی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۳</small><h2>روی پاکت پستی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">۱۴ / ۸ / <span class="guess">[۲۱؟]</span>     شاهی
 کنسروسازی شاهی، به دست علی اختریان برسد
@@ -236,7 +313,7 @@ Ali Akhtarian
 <article id="p5" data-files="38" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی تمبرها و مهرهای پست" type="button"><img alt="تمبرها و مهرهای پست" width="2350" height="1657" decoding="async" data-id="38"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image4(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۴</small><h2>تمبرها و مهرهای پست</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>یادگارهای خانوادگی ‌ / ‌ ۰۴</small><h2>تمبرها و مهرهای پست</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">پست ایران
 ۱۰ دینار
@@ -245,7 +322,7 @@ Ali Akhtarian
 <article id="p1" data-files="44" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی سهم زمین و نامهٔ تسلیت" type="button"><img alt="سهم زمین و نامهٔ تسلیت" width="2350" height="1653" decoding="async" data-id="44"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image0(3).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۵</small><h2>سهم زمین و نامهٔ تسلیت</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۵</small><h2>سهم زمین و نامهٔ تسلیت</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 قربانت شوم
@@ -274,7 +351,7 @@ Ali Akhtarian
 <article id="p2" data-files="45" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی در انتظار هزینهٔ سفر" type="button"><img alt="در انتظار هزینهٔ سفر" width="2350" height="1643" decoding="async" data-id="45"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image1(3).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۶</small><h2>در انتظار هزینهٔ سفر</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۶</small><h2>در انتظار هزینهٔ سفر</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 فدایت شوم
@@ -304,7 +381,7 @@ Ali Akhtarian
 <article id="p3" data-files="46" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی بازگشت به ولایت" type="button"><img alt="بازگشت به ولایت" width="2350" height="1657" decoding="async" data-id="46"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image2(3).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۷</small><h2>بازگشت به ولایت</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۷</small><h2>بازگشت به ولایت</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 محمدکاظم <span class="guess">[خان؟]</span>
@@ -331,7 +408,7 @@ Ali Akhtarian
 <article id="p4" data-files="47" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی عریضه‌ها و مشق نامه" type="button"><img alt="عریضه‌ها و مشق نامه" width="2350" height="1643" decoding="async" data-id="47"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image3(3).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۸</small><h2>عریضه‌ها و مشق نامه</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۸</small><h2>عریضه‌ها و مشق نامه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">قبله‌گاها
 اولاً به <span class="gap">[ناخوانا]</span> دولت حضرت <span class="gap">[ناخوانا]</span> جلالت‌عظمت <span class="gap">[ناخوانا]</span> بندگان حضرت <span class="gap">[ناخوانا]</span> در <span class="gap">[ناخوانا]</span>
@@ -357,7 +434,7 @@ Ali Akhtarian
 <article id="p7" data-files="40" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی احوال‌پرسی و دعا" type="button"><img alt="احوال‌پرسی و دعا" width="1651" height="2350" decoding="async" data-id="40"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image6(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۹</small><h2>احوال‌پرسی و دعا</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۰۹</small><h2>احوال‌پرسی و دعا</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">عرض می‌شود
 امیدوارم <span class="gap">[ناخوانا]</span> که جناب مستطاب عالی‌<span class="guess">[مقام؟]</span> <span class="gap">[ناخوانا]</span>
@@ -378,7 +455,7 @@ Ali Akhtarian
 <article id="p14" data-files="30" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی عزیزتر از جان، برادر مهربان" type="button"><img alt="عزیزتر از جان، برادر مهربان" width="2350" height="1657" decoding="async" data-id="30"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image13(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۰</small><h2>عزیزتر از جان، برادر مهربان</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۰</small><h2>عزیزتر از جان، برادر مهربان</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ چپ
 عزیزتر از جان، برادر مهربان
@@ -407,7 +484,7 @@ Ali Akhtarian
 <article id="p16" data-files="32" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه با نوشته‌های حاشیه" type="button"><img alt="دو نامه با نوشته‌های حاشیه" width="2350" height="1643" decoding="async" data-id="32"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image15(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۱</small><h2>دو نامه با نوشته‌های حاشیه</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۱</small><h2>دو نامه با نوشته‌های حاشیه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 اردبیل
@@ -445,7 +522,7 @@ Ali Akhtarian
 <article id="p18" data-files="18" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامهٔ ماه محرم" type="button"><img alt="نامهٔ ماه محرم" width="1600" height="1125" decoding="async" data-id="18"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image0(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۲</small><h2>نامهٔ ماه محرم</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۲</small><h2>نامهٔ ماه محرم</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 ۱۷ شهر محرم‌الحرام <span class="gap">[ناخوانا]</span>
@@ -474,7 +551,7 @@ Ali Akhtarian
 <article id="p19" data-files="19" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه و حساب‌های دو برگ" type="button"><img alt="نامه و حساب‌های دو برگ" width="1600" height="1125" decoding="async" data-id="19"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image1(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۳</small><h2>نامه و حساب‌های دو برگ</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۳</small><h2>نامه و حساب‌های دو برگ</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 فدایت شوم
@@ -505,7 +582,7 @@ Ali Akhtarian
 <article id="p20" data-files="20" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه دربارهٔ کار و حساب" type="button"><img alt="دو نامه دربارهٔ کار و حساب" width="1600" height="1125" decoding="async" data-id="20"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image2(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۴</small><h2>دو نامه دربارهٔ کار و حساب</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۴</small><h2>دو نامه دربارهٔ کار و حساب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 ۴ شهر رجب
@@ -534,7 +611,7 @@ Ali Akhtarian
 <article id="p21" data-files="21" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه‌ای دربارهٔ زمین" type="button"><img alt="نامه‌ای دربارهٔ زمین" width="1600" height="1125" decoding="async" data-id="21"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image3(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۵</small><h2>نامه‌ای دربارهٔ زمین</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۵</small><h2>نامه‌ای دربارهٔ زمین</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 برادر <span class="gap">[ناخوانا]</span> شوم، خریدار <span class="gap">[ناخوانا]</span> به تاریخ <span class="gap">[ناخوانا]</span>
@@ -569,7 +646,7 @@ Ali Akhtarian
 <article id="p22" data-files="65" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی درخواست رسیدگی به میراث" type="button"><img alt="درخواست رسیدگی به میراث" width="1807" height="2350" decoding="async" data-id="65"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image4-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۶</small><h2>درخواست رسیدگی به میراث</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۶</small><h2>درخواست رسیدگی به میراث</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">قربان حضور مبارکت روم، ظلّ مبارک جناب اجلّ اشرف ارفع
 والا، روحی فداه، در فرق غلام خانه‌زاد مستدام. <span class="guess">[چون؟]</span> از حقّ ادّعای <span class="guess">[خود؟]</span>
@@ -587,7 +664,7 @@ Ali Akhtarian
 <article id="p23" data-files="66" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو برگ از یک مکاتبه" type="button"><img alt="دو برگ از یک مکاتبه" width="2350" height="1643" decoding="async" data-id="66"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image5-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۷</small><h2>دو برگ از یک مکاتبه</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۷</small><h2>دو برگ از یک مکاتبه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 <span class="gap">[ناخوانا]</span> مخصوص <span class="gap">[ناخوانا]</span> خودمان <span class="gap">[ناخوانا]</span> درست
@@ -613,7 +690,7 @@ Ali Akhtarian
 <article id="p26" data-files="70" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه‌ها و نقش‌های رنگی" type="button"><img alt="نامه‌ها و نقش‌های رنگی" width="2350" height="1643" decoding="async" data-id="70"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image9-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۸</small><h2>نامه‌ها و نقش‌های رنگی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۸</small><h2>نامه‌ها و نقش‌های رنگی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 فدایت شوم، حالت ارادت فدوی در حدّ <span class="gap">[ناخوانا]</span>
@@ -637,7 +714,7 @@ Ali Akhtarian
 <article id="p27" data-files="58" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی یادداشت روی کاغذ آبی" type="button"><img alt="یادداشت روی کاغذ آبی" width="1649" height="2350" decoding="async" data-id="58"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image10-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۹</small><h2>یادداشت روی کاغذ آبی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۱۹</small><h2>یادداشت روی کاغذ آبی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="gap">[ناخوانا]</span>، <span class="guess">[رامین؟]</span>، <span class="guess">[پرویز؟]</span>، <span class="guess">[طیس؟]</span>
 <span class="gap">[ناخوانا]</span>، <span class="guess">[رامین؟]</span>، <span class="guess">[پرویز؟]</span>، <span class="guess">[طیس؟]</span>
@@ -652,7 +729,7 @@ Ali Akhtarian
 <article id="p28" data-files="59" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه و پیش‌نویس وکالت‌نامه" type="button"><img alt="نامه و پیش‌نویس وکالت‌نامه" width="2350" height="1643" decoding="async" data-id="59"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image11-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۰</small><h2>نامه و پیش‌نویس وکالت‌نامه</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۰</small><h2>نامه و پیش‌نویس وکالت‌نامه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 فدایت شوم، رقیمهٔ شریفه <span class="guess">[صادره؟]</span> در باب <span class="gap">[ناخوانا]</span> سرکار <span class="gap">[ناخوانا]</span> را <span class="gap">[ناخوانا]</span>
@@ -683,7 +760,7 @@ Ali Akhtarian
 <article id="p29" data-files="60" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه دربارهٔ تجارت و حقوق مالک" type="button"><img alt="دو نامه دربارهٔ تجارت و حقوق مالک" width="2350" height="1643" decoding="async" data-id="60"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image12-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۱</small><h2>دو نامه دربارهٔ تجارت و حقوق مالک</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۱</small><h2>دو نامه دربارهٔ تجارت و حقوق مالک</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 فدایت شوم، استدعای <span class="gap">[ناخوانا]</span> این است
@@ -706,7 +783,7 @@ Ali Akhtarian
 <article id="p35" data-files="72" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه روی کاغذ تاخورده" type="button"><img alt="نامه روی کاغذ تاخورده" width="1809" height="2350" decoding="async" data-id="72"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image1-3.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۲</small><h2>نامه روی کاغذ تاخورده</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۲</small><h2>نامه روی کاغذ تاخورده</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">تصدّق حضور مبارکت شوم. امروز <span class="gap">[ناخوانا]</span> از خانه <span class="gap">[ناخوانا]</span> حضور مبارک <span class="gap">[ناخوانا]</span> اشرف ارفع <span class="gap">[ناخوانا]</span>
 از حالت <span class="gap">[ناخوانا]</span> که <span class="guess">[اتفاق افتاده؟]</span> و سایر وقایع دیروز <span class="gap">[ناخوانا]</span> را معروض <span class="gap">[ناخوانا]</span> از این طرف <span class="gap">[ناخوانا]</span> به عرض <span class="gap">[ناخوانا]</span>
@@ -732,7 +809,7 @@ Ali Akhtarian
 <article id="p36" data-files="73" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه با دو رنگ مرکب" type="button"><img alt="نامه با دو رنگ مرکب" width="1807" height="2350" decoding="async" data-id="73"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image2-3.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۳</small><h2>نامه با دو رنگ مرکب</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۳</small><h2>نامه با دو رنگ مرکب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">فدایت شوم، درست به یاد <span class="guess">[خاطر ندارم؟]</span> آن‌که
 صحبت یوسف به <span class="gap">[ناخوانا]</span> بنده <span class="gap">[ناخوانا]</span>
@@ -743,7 +820,7 @@ Ali Akhtarian
 <article id="p48" data-files="48" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامهٔ حاشیه‌دار" type="button"><img alt="دو نامهٔ حاشیه‌دار" width="2350" height="1649" decoding="async" data-id="48"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image0-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۴</small><h2>دو نامهٔ حاشیه‌دار</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۴</small><h2>دو نامهٔ حاشیه‌دار</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">در این <span class="guess">[دم؟]</span>
 رقعهٔ شریفه صادر شده، ادراک <span class="gap">[ناخوانا]</span>
@@ -759,7 +836,7 @@ Ali Akhtarian
 <article id="p49" data-files="49" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه با حاشیه‌نویسی" type="button"><img alt="دو نامه با حاشیه‌نویسی" width="2350" height="1649" decoding="async" data-id="49"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image1-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۵</small><h2>دو نامه با حاشیه‌نویسی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۵</small><h2>دو نامه با حاشیه‌نویسی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 قبله‌گاها
@@ -784,7 +861,7 @@ Ali Akhtarian
 <article id="p51" data-files="51" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامهٔ نیمه‌خوانا" type="button"><img alt="دو نامهٔ نیمه‌خوانا" width="2350" height="1653" decoding="async" data-id="51"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image3-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۶</small><h2>دو نامهٔ نیمه‌خوانا</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۶</small><h2>دو نامهٔ نیمه‌خوانا</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">برگ راست
 <span class="gap">[ناخوانا]</span> چون در ولایت و چه کار <span class="gap">[ناخوانا]</span> صغیر <span class="gap">[ناخوانا]</span>
@@ -815,7 +892,7 @@ Ali Akhtarian
 <article id="p53" data-files="53" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه‌ای به تبریز و برگی از حساب" type="button"><img alt="نامه‌ای به تبریز و برگی از حساب" width="1651" height="2350" decoding="async" data-id="53"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image5-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۷</small><h2>نامه‌ای به تبریز و برگی از حساب</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۷</small><h2>نامه‌ای به تبریز و برگی از حساب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">در دارالسلطنهٔ تبریز
 سرای حاجی <span class="guess">[صفر؟]</span>، در <span class="guess">[جوف؟]</span> سرکار قبله‌گاهم <span class="gap">[ناخوانا]</span>، آقای میرزا محمد آقا <span class="gap">[ناخوانا]</span> تقدیم و کارسازی فرمایند.
@@ -835,7 +912,7 @@ Ali Akhtarian
 <article id="p54" data-files="54" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه و یادداشت حاشیه" type="button"><img alt="دو نامه و یادداشت حاشیه" width="2350" height="1653" decoding="async" data-id="54"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image6-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۸</small><h2>دو نامه و یادداشت حاشیه</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۸</small><h2>دو نامه و یادداشت حاشیه</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">برگ راست
 <span class="guess">[قدرآشنا؟]</span>
@@ -863,7 +940,7 @@ Ali Akhtarian
 <article id="p55" data-files="55" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه روی کاغذ آبی" type="button"><img alt="دو نامه روی کاغذ آبی" width="2350" height="1653" decoding="async" data-id="55"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image7-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۹</small><h2>دو نامه روی کاغذ آبی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۲۹</small><h2>دو نامه روی کاغذ آبی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">برگ راست
 قبله‌گاها
@@ -880,7 +957,7 @@ Ali Akhtarian
 <article id="p57" data-files="57" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نامه با سرآغاز «فدایت شوم»" type="button"><img alt="دو نامه با سرآغاز «فدایت شوم»" width="2350" height="1649" decoding="async" data-id="57"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image9-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۳۰</small><h2>دو نامه با سرآغاز «فدایت شوم»</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>نامه‌ها و یادداشت‌ها ‌ / ‌ ۳۰</small><h2>دو نامه با سرآغاز «فدایت شوم»</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">برگ راست
 فدایت شوم، در این اوقات که به عرض <span class="guess">[دعا؟]</span> اقدام
@@ -916,7 +993,7 @@ Ali Akhtarian
 <article id="p8" data-files="68" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نامه‌ها و حساب‌های حاشیه‌دار" type="button"><img alt="نامه‌ها و حساب‌های حاشیه‌دار" width="2350" height="1657" decoding="async" data-id="68"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image7-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۱</small><h2>نامه‌ها و حساب‌های حاشیه‌دار</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۱</small><h2>نامه‌ها و حساب‌های حاشیه‌دار</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">برگ راست
 <span class="guess">[۲؟]</span> رجب
@@ -956,7 +1033,7 @@ Ali Akhtarian
 <article id="p25" data-files="69" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی پشت برگ پاره‌شده" type="button"><img alt="پشت برگ پاره‌شده" width="2350" height="1657" decoding="async" data-id="69"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image8-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۲</small><h2>پشت برگ پاره‌شده</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۲</small><h2>پشت برگ پاره‌شده</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="guess">[فدایت شوم؟]</span>، رقیمه <span class="guess">[را؟]</span> مصحوب <span class="gap">[ناخوانا]</span> <span class="guess">[وارد؟]</span> <span class="gap">[ناخوانا]</span> شدم.
 <span class="guess">[فدایت شوم؟]</span>، رقیمه <span class="guess">[را؟]</span> مصحوب <span class="gap">[ناخوانا]</span>
@@ -965,7 +1042,7 @@ Ali Akhtarian
 <article id="p37" data-files="74" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی پاره‌ای از نامه و حساب" type="button"><img alt="پاره‌ای از نامه و حساب" width="1809" height="2350" decoding="async" data-id="74"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image3-3.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۳</small><h2>پاره‌ای از نامه و حساب</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۳</small><h2>پاره‌ای از نامه و حساب</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="gap">[ناخوانا]</span> به خوبی <span class="guess">[مرحمت؟]</span> فرما، یک قطعه <span class="gap">[ناخوانا]</span> و <span class="gap">[ناخوانا]</span> به مبلغ <span class="gap">[ناخوانا]</span> رسید
 <span class="gap">[ناخوانا]</span> در <span class="gap">[ناخوانا]</span>
@@ -977,7 +1054,7 @@ Ali Akhtarian
 <article id="p50" data-files="50" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی دو نقش مهر" type="button"><img alt="دو نقش مهر" width="1651" height="2350" decoding="async" data-id="50"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image2-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۴</small><h2>دو نقش مهر</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۴</small><h2>دو نقش مهر</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="guess">[قربان؟]</span> <span class="gap">[ناخوانا]</span> <span class="guess">[مبارک؟]</span>
 <span class="gap">[ناخوانا]</span> ۵<span class="guess">[۱؟]</span></div><aside>بالای برگه لکهٔ جوهر روی نوشته افتاده است. دو اثر مهر و چند خطِ تمرین قلم هم دیده می‌شود. متن مهرها واضح نیست.</aside></div>
@@ -985,7 +1062,7 @@ Ali Akhtarian
 <article id="p15" data-files="31" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نوشتهٔ مرکبی" type="button"><img alt="نوشتهٔ مرکبی" width="1649" height="2350" decoding="async" data-id="31"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image14(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۵</small><h2>نوشتهٔ مرکبی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>حساب‌ها و برگ‌های پراکنده ‌ / ‌ ۳۵</small><h2>نوشتهٔ مرکبی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="gap">[ناخوانا]</span> به <span class="gap">[ناخوانا]</span>
 <span class="gap">[ناخوانا]</span>
@@ -995,7 +1072,7 @@ Ali Akhtarian
 <article id="p17" data-files="33" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی تمرین حروف و عبارت‌ها" type="button"><img alt="تمرین حروف و عبارت‌ها" width="2350" height="1643" decoding="async" data-id="33"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image16(1).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۶</small><h2>تمرین حروف و عبارت‌ها</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۶</small><h2>تمرین حروف و عبارت‌ها</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="guess">[حضرت مستطاب؟]</span> عالی
 رقیمهٔ محترم <span class="gap">[ناخوانا]</span>
@@ -1012,7 +1089,7 @@ Ali Akhtarian
 <article id="p24" data-files="67" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی سیاه‌مشق روی کاغذ آبی" type="button"><img alt="سیاه‌مشق روی کاغذ آبی" width="1649" height="2350" decoding="async" data-id="67"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image6-2.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۷</small><h2>سیاه‌مشق روی کاغذ آبی</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۷</small><h2>سیاه‌مشق روی کاغذ آبی</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">ع، ع <span class="gap">[ناخوانا]</span>
 <span class="guess">[یا علی؟]</span> <span class="gap">[ناخوانا]</span>
@@ -1023,7 +1100,7 @@ Ali Akhtarian
 <article id="p52" data-files="52" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی مشق قلم و طرح پیکر" type="button"><img alt="مشق قلم و طرح پیکر" width="1651" height="2350" decoding="async" data-id="52"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image4-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۸</small><h2>مشق قلم و طرح پیکر</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۸</small><h2>مشق قلم و طرح پیکر</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text"><span class="guess">[حضرت؟]</span> <span class="guess">[جناب؟]</span> <span class="gap">[ناخوانا]</span>
 <span class="guess">[به یقین؟]</span> هزار لطفی و <span class="gap">[ناخوانا]</span> صحه <span class="gap">[ناخوانا]</span>
@@ -1035,7 +1112,7 @@ Ali Akhtarian
 <article id="p56" data-files="56" data-cut="1">
   <figure><button class="scan" aria-label="بزرگ‌نمایی روی دریا خس نشیند" type="button"><img alt="روی دریا خس نشیند" width="1651" height="2350" decoding="async" data-id="56"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image8-1.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۹</small><h2>روی دریا خس نشیند</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>مشق خط و شعر ‌ / ‌ ۳۹</small><h2>روی دریا خس نشیند</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   <div class="warning">بخشی از تصویر در فایل اصلی موجود نیست.</div>
   <div class="text">ناکسی گر از کسی بالا نشیند
 عیب نیست، روی دریا
@@ -1047,7 +1124,7 @@ Ali Akhtarian
 <article id="p13" data-files="13" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی روایت اهل بیت در شام" type="button"><img alt="روایت اهل بیت در شام" width="1600" height="1131" decoding="async" data-id="13"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image12.jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۰</small><h2>روایت اهل بیت در شام</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۰</small><h2>روایت اهل بیت در شام</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">واقعهٔ <span class="guess">[حال؟]</span> طفلان اهل بیت <span class="gap">[ناخوانا]</span> شام
 
@@ -1096,7 +1173,7 @@ Ali Akhtarian
 <article id="p10" data-files="41" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی گفت‌وگوی سکینه با دختر یزید" type="button"><img alt="گفت‌وگوی سکینه با دختر یزید" width="2350" height="1663" decoding="async" data-id="41"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image9(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۱</small><h2>گفت‌وگوی سکینه با دختر یزید</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۱</small><h2>گفت‌وگوی سکینه با دختر یزید</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">چه زودی <span class="gap">[ناخوانا]</span>، سکینه <span class="gap">[ناخوانا]</span> تکیه بر <span class="gap">[ناخوانا]</span>
 بگو <span class="gap">[ناخوانا]</span> یتیم عالم <span class="gap">[ناخوانا]</span>، خدایا یک <span class="gap">[ناخوانا]</span> در آخرت نصیبم باشد
@@ -1131,7 +1208,7 @@ Ali Akhtarian
 <article id="p11" data-files="42" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی سکینه و زینب در شام" type="button"><img alt="سکینه و زینب در شام" width="2350" height="1663" decoding="async" data-id="42"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image10(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۲</small><h2>سکینه و زینب در شام</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۲</small><h2>سکینه و زینب در شام</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text"><span class="gap">[ناخوانا]</span> پهلو پاره‌پاره <span class="gap">[ناخوانا]</span> بگفت و از هوش برفت.
 دختر یزید <span class="gap">[ناخوانا]</span> اهل بیت <span class="gap">[ناخوانا]</span>، <span class="guess">[خروشی؟]</span> که در خراب شام <span class="gap">[ناخوانا]</span>.
@@ -1169,7 +1246,7 @@ Ali Akhtarian
 <article id="p12" data-files="43" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی نوحه و روایت اسیران کربلا" type="button"><img alt="نوحه و روایت اسیران کربلا" width="2350" height="1663" decoding="async" data-id="43"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
   <figcaption><bdi class="only">image11(2).jpg</bdi></figcaption></figure>
-  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۳</small><h2>نوحه و روایت اسیران کربلا</h2></div><button type="button" class="copy"><svg><use href="#copy"/></svg>کپی متن</button></header>
+  <div class="reading"><header><div><small>روایت‌ها و مرثیه‌ها ‌ / ‌ ۴۳</small><h2>نوحه و روایت اسیران کربلا</h2></div><button type="button" class="copy" title="کپی متن"><svg><use href="#copy"/></svg>کپی متن</button></header>
   
   <div class="text">آه <span class="gap">[ناخوانا]</span> ای <span class="guess">[مادر؟]</span> اسیران کربلا <span class="gap">[ناخوانا]</span> تو <span class="gap">[ناخوانا]</span> باشی.
 به فاطمهٔ زهرا رو <span class="gap">[ناخوانا]</span> و می‌گفتی <span class="gap">[ناخوانا]</span> من زینبم.
@@ -1208,8 +1285,8 @@ Ali Akhtarian
 سلامم را <span class="gap">[ناخوانا]</span> و گفت <span class="gap">[ناخوانا]</span> در این خرابه یک <span class="gap">[ناخوانا]</span> دیدم که به جای <span class="gap">[ناخوانا]</span>
 سلامم <span class="gap">[ناخوانا]</span> گفت <span class="gap">[ناخوانا]</span> ما را می‌شناسی که از کدام دیاریم؟
 و خود شنید که <span class="gap">[ناخوانا]</span> و عرض کردم <span class="gap">[ناخوانا]</span> ما را هزار <span class="gap">[ناخوانا]</span></div><aside>نثر و مرثیه دربارهٔ اسیران کربلا. برگ دوم در سمت چپ است. خوانش چند سطر از هر دو برگ تقریبی است.</aside></div>
- </article></main>
-<dialog class="index" aria-labelledby="index-head"><header><h2 id="index-head">فهرست آلبوم</h2><button onclick="this.closest('dialog').close()">بستن ×</button></header>
+ </article></main><footer><a href="#top">بازگشت به بالای آلبوم <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></footer>
+<dialog class="index" aria-labelledby="index-head"><header><h2 id="index-head">فهرست آلبوم</h2><button aria-label="بستن" onclick="this.closest('dialog').close()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header>
 <p>عنوان‌ها برای یافتن نوشته‌ها افزوده شده‌اند. در ۱۴ تصویر، یکی از دو برگ برای خواندن چرخانده شده است. در این نسخه از هر تصویر یک فایل آمده است. ۸ تصویر ناقص‌اند.</p><h3>یادگارهای خانوادگی</h3><a href="#p9" data-for="p9"><span>۰۱</span><div>یادداشت باباعلی برای مهران<small><bdi>image8.jpg</bdi></small></div></a><a href="#p34" data-for="p34"><span>۰۲</span><div>شجره‌نامهٔ علی اختریان<small><bdi>image0-3.jpg</bdi></small></div></a><a href="#p6" data-for="p6"><span>۰۳</span><div>روی پاکت پستی<small><bdi>image5(2).jpg</bdi></small></div></a><a href="#p5" data-for="p5"><span>۰۴</span><div>تمبرها و مهرهای پست<small><bdi>image4(2).jpg</bdi></small></div></a><h3>نامه‌ها و یادداشت‌ها</h3><a href="#p1" data-for="p1"><span>۰۵</span><div>سهم زمین و نامهٔ تسلیت<small><bdi>image0(3).jpg</bdi></small></div></a><a href="#p2" data-for="p2"><span>۰۶</span><div>در انتظار هزینهٔ سفر<small><bdi>image1(3).jpg</bdi></small></div></a><a href="#p3" data-for="p3"><span>۰۷</span><div>بازگشت به ولایت<small><bdi>image2(3).jpg</bdi></small></div></a><a href="#p4" data-for="p4"><span>۰۸</span><div>عریضه‌ها و مشق نامه<small><bdi>image3(3).jpg</bdi></small></div></a><a href="#p7" data-for="p7"><span>۰۹</span><div>احوال‌پرسی و دعا<small><bdi>image6(2).jpg</bdi></small></div></a><a href="#p14" data-for="p14"><span>۱۰</span><div>عزیزتر از جان، برادر مهربان<small><bdi>image13(1).jpg</bdi></small></div></a><a href="#p16" data-for="p16"><span>۱۱</span><div>دو نامه با نوشته‌های حاشیه<small><bdi>image15(1).jpg</bdi></small></div></a><a href="#p18" data-for="p18"><span>۱۲</span><div>نامهٔ ماه محرم<small><bdi>image0(1).jpg</bdi></small></div></a><a href="#p19" data-for="p19"><span>۱۳</span><div>نامه و حساب‌های دو برگ<small><bdi>image1(1).jpg</bdi></small></div></a><a href="#p20" data-for="p20"><span>۱۴</span><div>دو نامه دربارهٔ کار و حساب<small><bdi>image2(1).jpg</bdi></small></div></a><a href="#p21" data-for="p21"><span>۱۵</span><div>نامه‌ای دربارهٔ زمین<small><bdi>image3(1).jpg</bdi></small></div></a><a href="#p22" data-for="p22"><span>۱۶</span><div>درخواست رسیدگی به میراث<small><bdi>image4-2.jpg</bdi></small></div></a><a href="#p23" data-for="p23"><span>۱۷</span><div>دو برگ از یک مکاتبه<small><bdi>image5-2.jpg</bdi></small></div></a><a href="#p26" data-for="p26"><span>۱۸</span><div>نامه‌ها و نقش‌های رنگی<small><bdi>image9-2.jpg</bdi></small></div></a><a href="#p27" data-for="p27"><span>۱۹</span><div>یادداشت روی کاغذ آبی<small><bdi>image10-1.jpg</bdi></small></div></a><a href="#p28" data-for="p28"><span>۲۰</span><div>نامه و پیش‌نویس وکالت‌نامه<small><bdi>image11-1.jpg</bdi></small></div></a><a href="#p29" data-for="p29"><span>۲۱</span><div>دو نامه دربارهٔ تجارت و حقوق مالک<small><bdi>image12-1.jpg</bdi></small></div></a><a href="#p35" data-for="p35"><span>۲۲</span><div>نامه روی کاغذ تاخورده<small><bdi>image1-3.jpg</bdi></small></div></a><a href="#p36" data-for="p36"><span>۲۳</span><div>نامه با دو رنگ مرکب<small><bdi>image2-3.jpg</bdi></small></div></a><a href="#p48" data-for="p48"><span>۲۴</span><div>دو نامهٔ حاشیه‌دار<small><bdi>image0-1.jpg</bdi></small></div></a><a href="#p49" data-for="p49"><span>۲۵</span><div>دو نامه با حاشیه‌نویسی<small><bdi>image1-1.jpg</bdi></small></div></a><a href="#p51" data-for="p51"><span>۲۶</span><div>دو نامهٔ نیمه‌خوانا<small><bdi>image3-1.jpg</bdi></small></div></a><a href="#p53" data-for="p53"><span>۲۷</span><div>نامه‌ای به تبریز و برگی از حساب<small><bdi>image5-1.jpg</bdi></small></div></a><a href="#p54" data-for="p54"><span>۲۸</span><div>دو نامه و یادداشت حاشیه<small><bdi>image6-1.jpg</bdi></small></div></a><a href="#p55" data-for="p55"><span>۲۹</span><div>دو نامه روی کاغذ آبی<small><bdi>image7-1.jpg</bdi></small></div></a><a href="#p57" data-for="p57"><span>۳۰</span><div>دو نامه با سرآغاز «فدایت شوم»<small><bdi>image9-1.jpg</bdi></small></div></a><h3>حساب‌ها و برگ‌های پراکنده</h3><a href="#p8" data-for="p8"><span>۳۱</span><div>نامه‌ها و حساب‌های حاشیه‌دار<small><bdi>image7-2.jpg</bdi></small></div></a><a href="#p25" data-for="p25"><span>۳۲</span><div>پشت برگ پاره‌شده<small><bdi>image8-2.jpg</bdi></small></div></a><a href="#p37" data-for="p37"><span>۳۳</span><div>پاره‌ای از نامه و حساب<small><bdi>image3-3.jpg</bdi></small></div></a><a href="#p50" data-for="p50"><span>۳۴</span><div>دو نقش مهر<small><bdi>image2-1.jpg</bdi></small></div></a><a href="#p15" data-for="p15"><span>۳۵</span><div>نوشتهٔ مرکبی<small><bdi>image14(1).jpg</bdi></small></div></a><h3>مشق خط و شعر</h3><a href="#p17" data-for="p17"><span>۳۶</span><div>تمرین حروف و عبارت‌ها<small><bdi>image16(1).jpg</bdi></small></div></a><a href="#p24" data-for="p24"><span>۳۷</span><div>سیاه‌مشق روی کاغذ آبی<small><bdi>image6-2.jpg</bdi></small></div></a><a href="#p52" data-for="p52"><span>۳۸</span><div>مشق قلم و طرح پیکر<small><bdi>image4-1.jpg</bdi></small></div></a><a href="#p56" data-for="p56"><span>۳۹</span><div>روی دریا خس نشیند<small><bdi>image8-1.jpg</bdi></small></div></a><h3>روایت‌ها و مرثیه‌ها</h3><a href="#p13" data-for="p13"><span>۴۰</span><div>روایت اهل بیت در شام<small><bdi>image12.jpg</bdi></small></div></a><a href="#p10" data-for="p10"><span>۴۱</span><div>گفت‌وگوی سکینه با دختر یزید<small><bdi>image9(2).jpg</bdi></small></div></a><a href="#p11" data-for="p11"><span>۴۲</span><div>سکینه و زینب در شام<small><bdi>image10(2).jpg</bdi></small></div></a><a href="#p12" data-for="p12"><span>۴۳</span><div>نوحه و روایت اسیران کربلا<small><bdi>image11(2).jpg</bdi></small></div></a></dialog>
 <dialog class="viewer" aria-label="نمای بزرگ تصویر"><header>
 <button id="close">بستن ×</button><bdi id="current"></bdi>
@@ -1244,7 +1321,30 @@ for(const a of articles){
  }
 }
 }
-$('.story-en a').onclick=()=>{if(query.value){query.value='';search(false)}}
+for(const img of $$('[data-art]'))img.src=scanView(img.dataset.art)
+for(const link of $$('.stories a'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
+const gallery=$('.gallery'), help=$('.help')
+$('#guide').onclick=()=>help.showModal()
+$('#gallery').onclick=()=>{
+ if(!$('.tiles').childElementCount){
+  for(const [n,a] of articles.entries()){
+   const tile=document.createElement('a'),img=document.createElement('img'),caption=document.createElement('span')
+   tile.href='#'+a.id
+   img.loading='lazy';img.alt='';img.src=scanView(a.querySelector('.scan img').dataset.id)
+   caption.textContent=digits(String(n+1).padStart(2,'0'))+'  ·  '+a.querySelector('h2').textContent
+   tile.append(img,caption)
+   tile.onclick=event=>{event.preventDefault();gallery.close();index.querySelector('[data-for="'+a.id+'"]').click()}
+   $('.tiles').append(tile)
+  }
+ }
+ gallery.showModal()
+}
+for(const box of [gallery,help])box.onclick=e=>{
+ if(e.target!==box)return
+ const r=box.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close()
+}
+
 const searchable=articles.map(a=>normalize(a.textContent+(a.id==='p9'?' '+$('.dedication').textContent+' '+$('.story-en p').textContent:'')))
 function search(move=true){
  const q=normalize(query.value)
@@ -1254,7 +1354,7 @@ function search(move=true){
   if(!a.hidden){n++;let id=q&&a.dataset.files.split(',').find(id=>normalize(files[id][0]).includes(q));const img=a.querySelector('img');if(id||img.dataset.matched){showScan(img,id||a.dataset.files.split(',')[0]);if(id)img.dataset.matched='yes';else delete img.dataset.matched}}
  })
  $('#count').textContent=q?digits(n)+' نتیجه':'';$('#empty').hidden=n!==0
- if(move)window.scrollTo(0,0)
+ if(move)window.scrollTo(0,$('.cover').offsetHeight)
 }
 query.oninput=()=>search()
 $('#clear').onclick=()=>{query.value='';search();query.focus()}
