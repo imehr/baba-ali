@@ -257,7 +257,7 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 .film-link small i:before{content:' · '}
 .film-link svg{display:block;background:var(--blue);fill:#fff2d6;stroke:none;width:var(--play);height:var(--play);border-radius:50%;box-shadow:0 0 0 3px var(--sheet),0 0 0 4px #bd945e}
 .film-link a:is(:hover,:focus-visible) svg{background:var(--red)}
-#film-player{width:min(1100px,96vw,calc((96dvh - 106px)*16/9));max-width:96vw;max-height:96dvh;background:#082625;color:#fff8e9;border-radius:8px;box-shadow:0 22px 80px #0007}
+#film-player{width:min(1100px,96vw,calc((96dvh - 118px)*16/9));max-width:96vw;max-height:96dvh;background:#082625;color:#fff8e9;border-radius:8px;box-shadow:0 22px 80px #0007}
 #film-player::backdrop{background:#051814de}
 #film-player header{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px 8px 6px}
 #film-player h2{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;font-size:20px}
@@ -265,7 +265,13 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 #film-player button{width:42px;height:42px;flex:none;color:inherit}
 #film-player button:hover{background:#ffffff1a}
 #film-screen{position:relative;aspect-ratio:16/9;background:#000}
-#film-screen iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0}
+#film-screen video{display:block;position:absolute;inset:0;width:100%;height:100%;border:0}
+.film-footer{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 12px}
+.film-languages{display:flex;gap:3px;align-items:center}
+#film-player .film-languages button{width:auto;min-height:36px;height:auto;padding:4px 12px;border-radius:5px;font-size:15px}
+#film-player .film-languages [lang=en]{font:15px/1.5 Georgia,serif}
+#film-player .film-languages [aria-pressed=true]{background:#f3d5a5;color:#082625;font-weight:bold}
+#film-screen p{position:absolute;inset:0;display:grid;place-content:center;padding:20px;text-align:center;color:#fff}
 #film-player a{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 15px;padding:9px;color:#f3d5a5;font-size:15px;text-underline-offset:4px}
 #film-player a [lang=en]{font:15px/1.5 Georgia,serif}
 @media(max-width:540px){
@@ -274,13 +280,18 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
  .film-link a{font-size:17px}.film-link [lang=en]{font-size:16px}
  .film-link small,.film-link [lang=en] small{font-size:14px;text-wrap:balance}
  #film-player h2,#film-player h2 [lang=en]{font-size:17px}
+ .film-footer{padding-inline:6px}
+ #film-player .film-footer a{padding:6px;font-size:14px}
+ #film-player .film-footer a span[lang=en]{font-size:14px}
+ #film-player:has([data-narration=fa][aria-pressed=true]) .film-footer a span[lang=en],
+ #film-player:has([data-narration=en][aria-pressed=true]) .film-footer a span:not([lang]){display:none}
 }
 @media(max-width:390px){
  .film-link{gap:9px;--play:36px}
  .film-link [lang=en]{font-size:15px}
 }
 @media(max-height:440px){
- #film-player{width:min(96vw,calc((96dvh - 80px)*16/9))}
+ #film-player{width:min(96vw,calc((96dvh - 90px)*16/9))}
  #film-player header{padding-block:0}#film-player a{padding:3px}
 }
 @media print{.film-link,#film-player{display:none!important}}
@@ -301,7 +312,7 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 </div>
 <div class="film-link">
 <a id="documentary" lang="fa" dir="rtl" href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" target="_blank" rel="noopener">
-<span>تماشای مستند<small>۳۴ دقیقه<wbr><i>با زیرنویس فارسی</i></small></span>
+<span>تماشای مستند<small>۳۴ دقیقه<wbr><i>روایت فارسی</i></small></span>
 <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 14.7v18.6a1 1 0 0 0 1.52.85l14-9.3a1 1 0 0 0 0-1.7l-14-9.3a1 1 0 0 0-1.52.85Z"/></svg>
 </a>
 <a id="documentary-en" lang="en" dir="ltr" href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" target="_blank" rel="noopener">Watch the documentary<small>34 min<wbr><i>English narration</i></small></a>
@@ -320,7 +331,12 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 <header><h2 id="film-heading"><span>آلبوم باباعلی</span><span dir="ltr" lang="en">Baba Ali’s Album</span></h2>
 <button type="button" aria-label="بستن / Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header>
 <div id="film-screen"></div>
-<a href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" rel="noopener" target="_blank"><span>تماشا در یوتیوب</span><span dir="ltr" lang="en">Watch on YouTube ↗</span></a>
+<div class="film-footer">
+<div class="film-languages" role="group" aria-label="زبان روایت / Narration language">
+<button type="button" lang="fa" data-narration="fa">فارسی</button>
+<button type="button" lang="en" dir="ltr" data-narration="en">English</button>
+</div>
+<a href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" rel="noopener" target="_blank"><span>تماشا در یوتیوب</span><span dir="ltr" lang="en">Watch on YouTube ↗</span></a></div>
 </dialog>
 <dialog class="help" aria-labelledby="help-heading"><header><h2 id="help-heading">راهنمای خواندن</h2><button onclick="this.closest('dialog').close()" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></header><div class="intro"><p>۴۳ تصویر از میان ۷۴ فایل · نسخهٔ وب</p>
 <p><span class="guess">[واژه؟]</span> خوانش احتمالی را نشان می‌دهد و <span class="gap">[ناخوانا]</span> جای یک یا چند واژهٔ خوانده‌نشده است. نام‌ها، تاریخ‌ها و رقم‌ها را با تصویر بسنجید.</p><p class="dating" lang="fa">قدمت‌ها تقریبی‌اند و از اختلاف سال نگارش و سال <span data-asof>۲۰۲۶</span> میلادی به‌دست آمده‌اند. تاریخ‌های قمری بر پایهٔ رؤیت ماه ممکن است یک روز تفاوت داشته باشند. اگر سال روشن نیست، قدمت را نامشخص نوشته‌ایم. تاریخ پاکت از روی نوشتهٔ روی آن و مهر پست حدس زده شده است.</p>
@@ -1504,60 +1520,119 @@ $('#gallery').onclick=()=>{
  }
  gallery.showModal()
 }
-const filmPlayer=$('#film-player'), filmLinks=$$('.film-link a')
-// YouTube may prefer a previously chosen track over the language in the URL.
-// Set the starting language once, then leave the viewer's controls alone.
-let filmAPI, activeFilm
-function setInitialTrack(frame,lang){
- if(!window.YT?.Player&&!filmAPI){
-  filmAPI=new Promise(resolve=>{
-   window.onYouTubeIframeAPIReady=resolve
+const filmPlayer=$('#film-player'), filmScreen=$('#film-screen')
+const narrationButtons=$$('[data-narration]')
+const filmBase=new URL(location.protocol==='file:'?'https://imehr.github.io/baba-ali/film/':'film/',location.href)
+let activeFilm, hlsLibrary
+function loadFilmLibrary(){
+ if(!hlsLibrary){
+  hlsLibrary=new Promise((resolve,reject)=>{
    const script=document.createElement('script')
-   script.src='https://www.youtube.com/iframe_api'
-   script.onerror=()=>{filmAPI=null;resolve()}
+   script.src=new URL('hls-1.7.5.min.js',filmBase)
+   script.onload=()=>resolve(window.Hls)
+   script.onerror=()=>{hlsLibrary=null;reject(new Error('Player unavailable'))}
    document.head.append(script)
   })
  }
- Promise.resolve(filmAPI).then(()=>{
-  if(!frame.isConnected||!window.YT?.Player)return
-  let initialized=false
-  function start({target}){
-   if(initialized||!frame.isConnected||!target.getOptions?.().includes('captions'))return
-   const track=target.getOption('captions','track')
-   if(!track?.languageCode&&lang!=='fa')return
-   initialized=true
-   if(track?.languageCode!==lang)target.setOption('captions','track',{languageCode:lang})
-  }
-  activeFilm=new YT.Player(frame,{events:{onReady:start,onApiChange:start,onStateChange:e=>{
-   if(e.data===YT.PlayerState.PLAYING)start(e)
-  }}})
- })
+ return hlsLibrary
 }
-if(/^https?:$/.test(location.protocol)&&typeof filmPlayer.showModal==='function'){
- for(const filmLink of filmLinks){
-  filmLink.setAttribute('aria-haspopup','dialog')
-  filmLink.setAttribute('aria-controls','film-player')
-  filmLink.onclick=event=>{
+function stopFilm(){
+ const old=activeFilm
+ if(!old)return
+ activeFilm=null
+ old.video.pause()
+ old.hls?.destroy()
+ old.video.removeAttribute('src')
+ old.video.load()
+ filmScreen.replaceChildren()
+}
+function playFilm(lang){
+ const previous=activeFilm?.video
+ const position=previous?.currentTime||0
+ const resume=!previous||!previous.paused
+ const volume=previous?.volume??1, muted=previous?.muted??false, rate=previous?.playbackRate||1
+ stopFilm()
+ const video=document.createElement('video')
+ const current=activeFilm={video,lang}
+ video.controls=true
+ video.playsInline=true
+ video.autoplay=resume
+ video.crossOrigin='anonymous'
+ video.volume=volume
+ video.muted=muted
+ video.lang=lang
+ video.dir='ltr'
+ video.setAttribute('aria-label',lang==='fa'?'آلبوم باباعلی، روایت فارسی':'Baba Ali’s Album, English narration')
+ for(const button of narrationButtons)button.setAttribute('aria-pressed',String(button.dataset.narration===lang))
+ for(const code of ['fa','en']){
+  const track=document.createElement('track')
+  track.kind='subtitles'
+  track.srclang=code
+  track.label=code==='fa'?'فارسی':'English'
+  track.src=new URL(code+'.vtt',filmBase)
+  track.default=code==='fa'&&lang==='fa'
+  video.append(track)
+ }
+ filmScreen.replaceChildren(video)
+ function failed(){
+  if(activeFilm!==current)return
+  stopFilm()
+  const note=document.createElement('p')
+  note.lang=lang
+  note.textContent=lang==='fa'?'پخش ممکن نشد. دوباره تلاش کنید یا فیلم را در یوتیوب ببینید.':'Playback failed. Try again or watch on YouTube.'
+  filmScreen.append(note)
+ }
+ video.addEventListener('error',failed,{once:true})
+ video.addEventListener('loadedmetadata',()=>{
+  if(activeFilm!==current)return
+  if(position>0)video.currentTime=position
+  video.playbackRate=rate
+  for(const track of video.textTracks){
+   if(track.kind==='subtitles')track.mode=lang==='fa'&&track.language==='fa'?'showing':'disabled'
+  }
+ },{once:true})
+ // Each playlist includes only the requested narration, regardless of device preferences.
+ const src=new URL(lang+'.m3u8',filmBase).href
+ const nativeHls=video.canPlayType('application/vnd.apple.mpegurl')
+ if(nativeHls&&(!window.MediaSource||video.webkitSupportsPresentationMode)){
+  video.src=src
+ }else{
+  loadFilmLibrary().then(Hls=>{
+   if(activeFilm!==current)return
+   if(!Hls.isSupported()){
+    if(nativeHls)video.src=src
+    else failed()
+    return
+   }
+   const hls=current.hls=new Hls({startPosition:position,maxBufferLength:20,maxMaxBufferLength:30,backBufferLength:30,capLevelToPlayerSize:true})
+   hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)failed()})
+   hls.loadSource(src)
+   hls.attachMedia(video)
+   if(resume)video.play().catch(()=>{})
+  }).catch(()=>{
+   if(activeFilm!==current)return
+   if(nativeHls)video.src=src
+   else failed()
+  })
+ }
+ if(resume)video.play().catch(()=>{}) // Native play controls remain available if autoplay is blocked.
+}
+if(typeof filmPlayer.showModal==='function'){
+ for(const link of $$('.film-link a')){
+  link.setAttribute('aria-haspopup','dialog')
+  link.setAttribute('aria-controls','film-player')
+  link.onclick=event=>{
    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
    event.preventDefault()
-   const frame=document.createElement('iframe')
-   frame.title=filmLink.lang==='fa'?'آلبوم باباعلی با زیرنویس فارسی':'Baba Ali’s Album — English narration'
-   frame.referrerPolicy='strict-origin-when-cross-origin'
-   frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'
-   frame.allowFullscreen=true
-   frame.src='https://www.youtube-nocookie.com/embed/i_hnXDsEF7Y?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin)
-    +(filmLink.lang==='fa'?'&hl=fa&cc_lang_pref=fa&cc_load_policy=1':'&cc_lang_pref=en')
-   $('#film-screen').replaceChildren(frame)
    filmPlayer.showModal()
-   setInitialTrack(frame,filmLink.lang)
+   playFilm(link.lang)
   }
  }
- filmPlayer.querySelector('button').onclick=()=>filmPlayer.close()
- filmPlayer.onclose=()=>{
-  activeFilm?.destroy()
-  activeFilm=null
-  $('#film-screen').replaceChildren()
+ for(const button of narrationButtons)button.onclick=()=>{
+  if(activeFilm?.lang!==button.dataset.narration)playFilm(button.dataset.narration)
  }
+ filmPlayer.querySelector('header button').onclick=()=>filmPlayer.close()
+ filmPlayer.onclose=stopFilm
 }
 for(const box of [gallery,help,filmPlayer])box.onclick=e=>{
  if(e.target!==box)return
