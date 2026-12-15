@@ -229,6 +229,11 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 .help{max-height:85svh}
 @media(max-width:620px){.date-notes{margin-top:0}.dateline p,.dateline p[lang=en]{font-size:15px}.dateline p[lang=en]{margin-top:8px}}
 @media print{.date-notes,.dateline p[lang=en]{font-size:10pt}.tree-jump{display:none}#tree-en{break-before:page}}
+
+.envelope-note{color:var(--ink);font-size:17px}
+.envelope-note a{color:var(--red);text-underline-offset:4px}
+.envelope-note p[lang=en]{margin-top:15px;font:18px/1.6 Georgia,serif}
+.envelope-detail{color:var(--soft);margin-top:16px;font-size:15px}
 </style></head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -366,7 +371,11 @@ Dated 1414 AH.</div>
 <p lang="en" dir="ltr"><span>Envelope · Possibly 14 Aban 1321 SH · 5 November 1942</span> <b data-start="1942" data-end="1942">About 84 years ago</b></p></div></div>
   <div class="text">۱۴ / ۸ / <span class="guess">[۲۱؟]</span>     شاهی
 کنسروسازی شاهی، به دست علی اختریان برسد
-فرستنده از آستارا، مشهدی محمد اختریان</div><aside>بخشی از تاریخ زیر سوراخ پاکت و پایان نام فرستنده در لبهٔ پاکت است. در یادداشت آغاز آلبوم، علی اختریان خط روی پاکت را به پدرش، مشهدی محمد اختریان، نسبت داده است.</aside></div>
+فرستنده از آستارا، مشهدی محمد اختریان</div><aside class="envelope-note">
+<p lang="fa" dir="rtl">این همان پاکتی است که باباعلی در <a href="#p9">نامه‌اش به من</a> از آن یاد می‌کند. نشانی روی پاکت را پدرش، مشهدی محمد اختریان، نوشته بود. این تنها نمونه‌ای از دستخط پدرش بود که برای باباعلی مانده بود. باباعلی به شوخی می‌نویسد که پدرش در مقایسه با دو برادرش «بدخط محض» بوده است.</p>
+<p lang="en" dir="ltr">This is the envelope Baba Ali mentioned in <a href="#letter-en">his letter to me</a>. His father, Mashhadi Mohammad Akhtarian, wrote the address. It was the only sample of his father’s handwriting Baba Ali had left. He joked that, compared with his two brothers, his father had dreadful handwriting.</p>
+<p class="envelope-detail">بخشی از تاریخ زیر سوراخ پاکت و پایان نام فرستنده در لبهٔ پاکت است.</p>
+</aside></div>
  </article>
 <article id="p5" data-files="38" data-cut="0">
   <figure><button class="scan" aria-label="بزرگ‌نمایی تمبرها و مهرهای پست" type="button"><img alt="تمبرها و مهرهای پست" width="2350" height="1657" decoding="async" data-id="38"><span><svg><use href="#expand"/></svg>بزرگ‌نمایی</span></button>
@@ -1412,7 +1421,7 @@ for(const a of articles){
 }
 }
 for(const img of $$('[data-art]'))img.src=scanView(img.dataset.art)
-for(const link of $$('.stories a'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
+for(const link of $$('.stories a,.envelope-note a'))link.onclick=()=>{if(query.value){query.value='';search(false)}}
 const gallery=$('.gallery'), help=$('.help')
 $('#guide').onclick=()=>help.showModal()
 $('#gallery').onclick=()=>{
