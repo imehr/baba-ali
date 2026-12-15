@@ -245,17 +245,18 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 .story-en .story-signature{font-style:italic;font-weight:400}
 .story-fa .story-signature svg{display:block;width:clamp(76px,6.3vw,98px);max-width:80%;height:auto}
 
-.film-link{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:17px;margin:26px auto 0;max-width:570px;padding-top:20px;border-top:1px solid var(--line);text-decoration:none;color:var(--blue)}
-.film-link span{text-align:start;line-height:1.4;font-weight:bold;font-size:19px}
+.film-link{--play:54px;display:grid;grid-template-columns:minmax(0,1fr) var(--play) minmax(0,1fr);align-items:center;gap:17px;margin:26px auto 0;max-width:570px;padding-top:20px;border-top:1px solid var(--line);text-decoration:none;color:var(--blue)}
+.film-link a{color:inherit;text-decoration:none;line-height:1.4;font-weight:bold;font-size:19px}
+.film-link a[lang=fa]{display:grid;grid-column:1/3;grid-template-columns:minmax(0,1fr) auto;gap:inherit;align-items:center;text-align:left}
+.film-link a[lang=en]{text-align:right}
+.film-link a:is(:hover,:focus-visible){color:var(--red)}
 .film-link [lang=en]{font:600 18px/1.4 Georgia,serif}
 .film-link small{display:block;color:var(--soft);font-size:15px;line-height:1.5;font-weight:normal;margin-top:3px}
 .film-link [lang=en] small{font:normal 15px/1.5 Georgia,serif}
 .film-link small i{font-style:normal;white-space:nowrap}
 .film-link small i:before{content:' · '}
-.film-link span[lang=fa]{text-align:left}
-.film-link span[lang=en]{text-align:right}
-.film-link svg{display:block;background:var(--blue);fill:#fff2d6;stroke:none;width:54px;height:54px;border-radius:50%;box-shadow:0 0 0 3px var(--sheet),0 0 0 4px #bd945e}
-.film-link:is(:hover,:focus-visible) svg{background:var(--red)}
+.film-link svg{display:block;background:var(--blue);fill:#fff2d6;stroke:none;width:var(--play);height:var(--play);border-radius:50%;box-shadow:0 0 0 3px var(--sheet),0 0 0 4px #bd945e}
+.film-link a:is(:hover,:focus-visible) svg{background:var(--red)}
 #film-player{width:min(1100px,96vw,calc((96dvh - 106px)*16/9));max-width:96vw;max-height:96dvh;background:#082625;color:#fff8e9;border-radius:8px;box-shadow:0 22px 80px #0007}
 #film-player::backdrop{background:#051814de}
 #film-player header{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px 8px 6px}
@@ -268,15 +269,14 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 #film-player a{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 15px;padding:9px;color:#f3d5a5;font-size:15px;text-underline-offset:4px}
 #film-player a [lang=en]{font:15px/1.5 Georgia,serif}
 @media(max-width:540px){
- .film-link{margin-top:18px;gap:12px;padding-top:16px}
+ .film-link{margin-top:18px;gap:12px;padding-top:16px;--play:42px}
  .film-link small i{display:block}.film-link small i:before{content:none}
- .film-link svg{width:42px;height:42px}
- .film-link span{font-size:17px}.film-link [lang=en]{font-size:16px}
+ .film-link a{font-size:17px}.film-link [lang=en]{font-size:16px}
  .film-link small,.film-link [lang=en] small{font-size:14px;text-wrap:balance}
  #film-player h2,#film-player h2 [lang=en]{font-size:17px}
 }
 @media(max-width:390px){
- .film-link{gap:9px}.film-link svg{width:36px;height:36px}
+ .film-link{gap:9px;--play:36px}
  .film-link [lang=en]{font-size:15px}
 }
 @media(max-height:440px){
@@ -299,11 +299,13 @@ h2{font-size:16pt}.file{color:black;font-size:8pt;padding:0}.file[aria-pressed=t
 <div class="story-fa"><p class="dedication">پدربزرگم، باباعلی، این آلبوم را روز تولدم به من هدیه داد. چند سال بعد، او را از دست دادم. سال‌ها گذشت تا سرانجام توانستم این دست‌نوشته‌ها را به یاد باباعلی اینجا منتشر کنم.<span class="story-signature" lang="fa"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مهران مظفری" viewBox="-2360 -1210 2400 1572"><g fill="#122320" stroke="none"><g data-line="0" data-half="0" data-word="0" data-rise="0" data-start="0" data-text="مهر" transform="translate(-901 0)"><g transform="translate(0 1)" data-kind="reconstruction" data-glyphs="form095v4p0 form095v4p1 form095v4p2"><g><path d="M281,-191Q246,-225 204.5,-251Q163,-277 119,-297Q108,-302 97,-306.5Q86,-311 74,-314Q70,-315 65.5,-316.5Q61,-318 57,-318L55,-315Q69,-298 89,-285Q109,-272 127,-259Q157,-238 186,-216Q215,-194 241,-169Q250,-160 258.5,-150Q267,-140 276,-131Q296,-109 315.5,-85.5Q335,-62 353,-38Q367,-18 381,2.5Q395,23 411,41Q412,28 412,14.5Q412,1 412,-12Q412,-18 412.5,-25Q413,-32 411,-37Q410,-40 407.5,-43Q405,-46 403,-49Q397,-57 391.5,-64Q386,-71 380,-79Q369,-94 357,-110Q345,-126 331,-140Q319,-153 306,-165.5Q293,-178 281,-191Z" transform="translate(-107 0) scale(1 -1)"></path><path d="M210,198Q229,205 246.5,212Q264,219 282,228Q291,233 299.5,239Q308,245 314,254Q326,272 320,289.5Q314,307 297.5,316.5Q281,326 262,321Q250,317 241.5,309.5Q233,302 226,293Q213,277 202.5,259Q192,241 182,223Q180,217 177,211.5Q174,206 171,200Q169,198 167,196Q165,194 165,191Q165,189 166,188Q167,187 167,185Q168,185 169,184Q170,183 172,183Q174,183 177,185Q180,187 182,188Q189,191 196,193Q203,195 210,198ZM-5,16Q-5,19 -5,22.5Q-5,26 -4,29Q-2,36 5,42.5Q12,49 17,54Q29,69 42,82.5Q55,96 68,109Q77,118 86.5,126Q96,134 105,142Q116,151 127.5,159.5Q139,168 147,180Q157,197 165.5,215Q174,233 183,250Q193,270 206,289Q219,308 232,327Q244,344 260,361Q276,378 295,387Q315,396 333,390Q351,384 360,365Q365,354 368,343Q368,340 368,337Q368,334 369,332Q371,330 372.5,329.5Q374,329 375,328Q381,331 385.5,336.5Q390,342 394,345Q394,325 394.5,305Q395,285 394,265Q383,261 372.5,256.5Q362,252 353,245Q334,231 319.5,209.5Q305,188 295,168Q296,166 297.5,164.5Q299,163 300,162Q306,163 311.5,164Q317,165 323,167Q341,171 358.5,177.5Q376,184 394,188Q396,165 394,142Q386,141 378.5,141Q371,141 363,140Q346,138 328.5,135.5Q311,133 294,130Q268,125 244,117Q220,109 195,100Q162,87 130,72Q98,57 71,34Q49,16 31,-6Q13,-28 -4,-51Q-5,-34 -5,-17.5Q-5,-1 -5,16ZM394,470Q394,466 394,460Q393,470 392.5,479Q392,488 394,498Q394,491 394,484Q394,477 394,470Z" transform="translate(299 0) scale(1 -1)"></path><path d="M-5,324Q-5,326 -5.5,329.5Q-6,333 -5,335Q-3,340 2.5,345Q8,350 11,355Q22,368 33,381.5Q44,395 54,409Q57,413 62.5,417Q68,421 69,425Q71,431 66,435Q61,439 56,441Q48,444 39,446Q30,448 22,450Q18,452 13.5,453Q9,454 7,457Q4,460 4,465.5Q4,471 3,475Q2,497 12.5,514Q23,531 35,547Q43,559 50.5,571Q58,583 67,594Q70,597 74,601.5Q78,606 82,608Q87,610 96,607Q105,604 111,603Q130,600 149,596Q168,592 185,582Q193,577 200,569Q207,561 208,550Q208,528 194.5,508Q181,488 168,471Q159,461 151,450.5Q143,440 134,430Q123,419 110.5,409.5Q98,400 87,390Q71,376 56.5,361Q42,346 29,329Q30,328 31.5,326Q33,324 34,323Q42,323 51,324.5Q60,326 69,328Q80,331 95,332Q110,333 123.5,328.5Q137,324 144,312Q151,299 149,286Q147,273 140.5,260Q134,247 127,237Q114,218 98.5,200.5Q83,183 64,169Q56,163 47.5,156.5Q39,150 29,146Q21,143 12.5,142.5Q4,142 -4,142Q-7,163 -4,185Q15,191 35,197.5Q55,204 72,214Q77,217 84,222.5Q91,228 91,235Q91,240 85.5,246Q80,252 76,255Q59,269 37,268Q15,267 -4,262Q-6,277 -5.5,292.5Q-5,308 -5,324Z" transform="translate(688 0) scale(1 -1)"></path></g></g></g><g data-line="0" data-half="0" data-word="0" data-rise="0" data-start="3" data-text="ا" transform="translate(-1070 0)"><g transform="translate(363 -220)" data-kind="source" data-glyphs="ash040p0"><g><path d="M174,662Q177,668 180,673.5Q183,679 186,684Q188,687 188.5,690Q189,693 192,695Q194,696 195.5,695.5Q197,695 199,695Q203,687 200.5,675Q198,663 196,654Q181,586 174.5,516.5Q168,447 162.5,378Q157,309 145,240.5Q133,172 109,106Q98,78 86,48Q74,18 56,-7Q54,-3 54.5,0.5Q55,4 57,9Q59,17 61,26Q63,35 64,43Q71,73 73.5,103.5Q76,134 80,165Q86,221 88,278Q90,335 92,392Q94,426 97,460Q100,494 109,527Q119,563 138,596Q157,629 174,662Z" transform="translate(0 0) scale(1 -1)"></path></g></g></g><g data-line="0" data-half="0" data-word="0" data-rise="0" data-start="4" data-text="ن" transform="translate(-1802 0)"><g transform="translate(345 -101)" data-kind="source" data-glyphs="ash051p0"><g><path d="M693,475Q696,482 699,490.5Q702,499 706,506L708,505Q710,496 709,486Q708,476 707,466Q706,435 707,404Q709,358 710,311.5Q711,265 704,219Q691,138 666,57Q641,-24 600,-97.5Q559,-171 498,-229Q449,-277 386,-303.5Q323,-330 254,-327Q233,-326 212.5,-322.5Q192,-319 172,-312Q156,-305 139.5,-295Q123,-285 110,-273Q93,-256 82.5,-234Q72,-212 66,-190Q52,-140 53.5,-86Q55,-32 65,18Q68,35 71.5,51Q75,67 80,83Q86,103 92.5,122.5Q99,142 108,162Q116,182 126,201.5Q136,221 147,241Q152,250 156.5,259Q161,268 169,275Q164,258 155,239.5Q146,221 139,203Q125,165 111.5,124.5Q98,84 96,43Q94,-4 109,-48Q124,-94 161.5,-120.5Q199,-147 244,-157Q282,-167 321.5,-164.5Q361,-162 399,-151Q450,-136 495.5,-109Q541,-82 576,-41Q603,-9 623,30Q643,69 648,111Q651,131 650.5,152Q650,173 649,193Q648,212 648,230Q648,248 647,267Q647,281 646,295.5Q645,310 647,324Q651,364 665,401Q679,438 693,475Z" transform="translate(0 0) scale(1 -1)"></path></g><g><path d="M-49,260Q-36,273 -22,287Q-8,301 3,315Q24,307 42.5,294.5Q61,282 78,267Q84,262 91,255Q98,248 99,240Q100,233 97,225Q94,217 90,211Q81,194 69,176.5Q57,159 43,145Q37,139 26.5,130Q16,121 7,121Q1,122 -5.5,127.5Q-12,133 -17,137Q-31,148 -45,158Q-59,168 -75,177Q-80,181 -88,185.5Q-96,190 -98,196Q-100,202 -97,208Q-94,214 -91,218Q-83,230 -71,240Q-59,250 -49,260Z" transform="translate(389 46) scale(1 -1)"></path></g></g></g><g data-line="0" data-half="0" data-word="1" data-rise="0.625" data-start="6" data-text="مظفر" transform="translate(-3059 -94)"><g transform="translate(890 -180)" data-kind="reconstruction" data-glyphs="ash096p0 ash096p1 ash096p2 ash096p3"><g><path d="M510,150Q515,154 520,159Q525,164 530,169Q531,171 533,172.5Q535,174 536,176Q538,181 537,189Q536,197 536,203Q537,213 540,222.5Q543,232 547,242Q548,214 548,187Q548,160 548,133Q548,126 548,118.5Q548,111 548,103Q548,101 548,97Q548,93 547,91Q546,89 542.5,87Q539,85 536,83Q530,79 524,74Q518,69 512,65Q491,48 472.5,28.5Q454,9 437,-11Q407,-46 382,-85Q357,-124 324,-157Q284,-197 234.5,-223Q185,-249 133,-272Q123,-276 113,-280.5Q103,-285 93,-290Q84,-294 75,-298Q66,-302 57,-304Q57,-303 57,-302Q57,-301 58,-299Q60,-297 62.5,-296Q65,-295 67,-293Q77,-287 87,-281Q97,-275 107,-269Q142,-246 176,-223.5Q210,-201 242,-174Q293,-130 333.5,-75Q374,-20 414,34Q436,64 459,94Q482,124 510,150Z" transform="translate(0 0) scale(1 -1)"></path><path d="M114,219Q126,222 140,229.5Q154,237 158,249Q160,254 158.5,261Q157,268 155,273Q147,292 128.5,302.5Q110,313 90,308Q78,305 67,298Q63,295 59,291.5Q55,288 52,283Q42,269 45.5,256Q49,243 60.5,233.5Q72,224 86.5,220Q101,216 114,219ZM-5,197Q-5,218 3.5,236Q12,254 22,272Q39,299 60,326Q81,353 107,374Q122,386 140,390.5Q158,395 176,386Q180,384 185.5,380.5Q191,377 192,372Q193,369 192.5,365.5Q192,362 192,359Q192,351 192,343.5Q192,336 192,328Q192,316 192,303.5Q192,291 192,279Q192,273 192.5,266.5Q193,260 192,255Q190,244 183.5,232.5Q177,221 172,211Q172,210 172.5,209Q173,208 174,207Q177,203 182.5,203.5Q188,204 192,204Q194,171 192,138Q171,133 150.5,133.5Q130,134 110,131Q80,125 51,112Q22,99 -5,84Q-7,112 -6,140.5Q-5,169 -5,197Z" transform="translate(542 0) scale(1 -1)"></path><path d="M-5,370Q-5,375 -5,382Q0,379 4,375Q8,371 11,366Q16,357 18.5,346Q21,335 21,325Q21,300 13,277Q5,254 -5,232Q-6,266 -5.5,301Q-5,336 -5,370ZM125,495Q127,515 129.5,534Q132,553 134,573Q135,587 136.5,602Q138,617 142,631Q146,642 151,653Q156,664 161,674Q167,688 173.5,701Q180,714 187,727Q194,739 200,755Q206,771 216,780Q218,773 215.5,765Q213,757 211,750Q207,735 203.5,720.5Q200,706 199,691Q195,650 194,608.5Q193,567 185,527Q181,505 175,483Q169,461 161,440Q158,431 154.5,422Q151,413 149,405Q152,401 155,399Q163,403 171.5,408.5Q180,414 189,418Q208,429 228,433Q248,437 269,426Q270,405 269.5,383Q269,361 269,339Q269,330 270,318Q271,306 269,297Q268,293 265,289Q262,285 260,281Q254,270 247.5,259.5Q241,249 235,239Q237,238 238.5,236Q240,234 241,233Q248,234 255,237.5Q262,241 269,244Q269,234 269,223.5Q269,213 269,202Q237,182 201,175Q165,168 129,161Q96,154 62,146Q28,138 -5,137Q-6,153 -6,170Q-6,187 -5,203Q3,205 11.5,204.5Q20,204 28,204Q38,205 49,206Q60,207 71,209Q101,215 128.5,227.5Q156,240 182,255Q192,261 205,268.5Q218,276 228,286Q238,296 240,309Q242,323 234.5,332.5Q227,342 214.5,348Q202,354 188.5,355.5Q175,357 164,356Q141,352 121.5,338Q102,324 85.5,305.5Q69,287 55,270Q46,259 35.5,246.5Q25,234 12,227Q17,239 26,250Q35,261 43,272Q56,288 68.5,305Q81,322 91,341Q110,375 115.5,416Q121,457 125,495Z" transform="translate(729 0) scale(1 -1)"></path><path d="M-6,419Q-6,422 -5.5,425Q-5,428 -5,430Q7,426 15,419Q33,403 35,381Q36,371 33,361Q30,351 27,342Q20,325 11.5,309.5Q3,294 -5,279Q-6,314 -6,349Q-6,384 -6,419ZM-6,226Q-6,232 -5,239Q2,244 9.5,248.5Q17,253 25,257Q44,270 61,285Q78,300 94,317Q123,347 149.5,380Q176,413 206,442Q215,451 225,459.5Q235,468 246,474Q256,480 267,485.5Q278,491 287,498Q301,509 310.5,525Q320,541 331,554Q337,547 342.5,538.5Q348,530 353,522Q363,506 371.5,488.5Q380,471 381,452Q382,425 368,402.5Q354,380 334,363Q329,358 320,351.5Q311,345 304,345Q301,345 298.5,346.5Q296,348 294,349Q287,352 280,355Q273,358 266,361Q247,369 228,369Q209,369 191,359Q164,344 143.5,317.5Q123,291 103,267Q94,256 84.5,246Q75,236 62,229Q56,226 50,224Q44,222 38,219Q27,214 16.5,208Q6,202 -5,197Q-6,204 -6,211.5Q-6,219 -6,226Z" transform="translate(993 0) scale(1 -1)"></path></g><g transform="translate(511 -158)"><path d="M-49,964Q-36,977 -22,991Q-8,1005 3,1019Q24,1011 42.5,998.5Q61,986 78,971Q84,966 91,959Q98,952 99,944Q100,937 97,929Q94,921 90,915Q81,898 69,880.5Q57,863 43,849Q37,843 26.5,834Q16,825 7,825Q1,826 -5.5,831.5Q-12,837 -17,841Q-31,852 -45,862Q-59,872 -75,881Q-80,885 -88,889.5Q-96,894 -98,900Q-100,906 -97,912Q-94,918 -91,922Q-83,934 -71,944Q-59,954 -49,964Z" transform="translate(597 298) scale(1 -1)"></path></g><g transform="translate(-332 -104)"><path d="M-49,260Q-36,273 -22,287Q-8,301 3,315Q24,307 42.5,294.5Q61,282 78,267Q84,262 91,255Q98,248 99,240Q100,233 97,225Q94,217 90,211Q81,194 69,176.5Q57,159 43,145Q37,139 26.5,130Q16,121 7,121Q1,122 -5.5,127.5Q-12,133 -17,137Q-31,148 -45,158Q-59,168 -75,177Q-80,181 -88,185.5Q-96,190 -98,196Q-100,202 -97,208Q-94,214 -91,218Q-83,230 -71,240Q-59,250 -49,260Z" transform="translate(1077 -474) scale(1 -1)"></path></g></g></g><g data-line="0" data-half="0" data-word="1" data-rise="0.875" data-start="10" data-text="ی" transform="translate(-3528 -131)"><g transform="translate(1156 -413)" data-kind="source" data-glyphs="ash054p0"><g><path d="M738,593Q749,598 763.5,603Q778,608 792.5,609.5Q807,611 819,606Q819,604 820,603Q821,602 821,601Q821,599 819.5,596.5Q818,594 817,592Q816,587 815,581.5Q814,576 812,570Q805,548 794.5,526Q784,504 769,486Q764,481 756.5,474.5Q749,468 741,468Q736,467 729.5,469.5Q723,472 717,473Q709,474 700.5,473Q692,472 684,470Q669,465 655.5,457.5Q642,450 629,441Q609,428 590.5,412.5Q572,397 555,380Q543,368 532,354Q521,340 518,323Q513,301 524,282Q535,263 552,252Q562,245 573.5,240.5Q585,236 594,228Q608,217 614,202Q620,187 623,171Q627,135 622.5,97.5Q618,60 609,25Q595,-32 569,-84.5Q543,-137 507,-184Q486,-213 461.5,-237.5Q437,-262 406,-281Q363,-309 315,-324.5Q267,-340 214,-334Q179,-330 145,-310.5Q111,-291 91,-261Q71,-231 63.5,-194.5Q56,-158 55,-123Q52,-63 65,-1.5Q78,60 98,116Q124,190 159.5,261Q195,332 239,398Q232,375 221.5,351.5Q211,328 201,306Q180,258 160,211Q144,174 130.5,135Q117,96 110.5,55.5Q104,15 110,-26Q113,-43 118,-59Q123,-75 131,-90Q137,-101 144,-110.5Q151,-120 160,-129Q186,-154 219.5,-165Q253,-176 289.5,-175.5Q326,-175 361.5,-165.5Q397,-156 427,-141Q439,-135 450.5,-128Q462,-121 473,-113Q491,-99 507.5,-82.5Q524,-66 538,-48Q544,-40 550,-31Q556,-22 561,-13Q567,-2 569,9Q572,17 571,24Q570,44 557.5,55Q545,66 528,73Q511,80 497,89Q478,101 464,120Q450,139 446,162Q442,186 447,209.5Q452,233 461,255.5Q470,278 479,300Q488,322 497,344Q506,366 518,387Q543,431 576.5,471Q610,511 650.5,543Q691,575 738,593Z" transform="translate(0 0) scale(1 -1)"></path></g></g></g></g></svg></span></p><a href="#p9">خواندن نامهٔ باباعلی <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a></div>
 <div class="story-en" lang="en" dir="ltr"><p>My grandfather, Baba Ali, gave me this album on my birthday. I lost him a few years later. Now, after all these years, I can finally share these handwritten pages in his memory.<span class="story-signature" lang="en">Mehran Mozaffari</span></p><a href="#letter-en">Read the letter in English <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a></div>
 </div>
-<a class="film-link" id="documentary" href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" target="_blank" rel="noopener">
-<span dir="rtl" lang="fa">تماشای مستند<small>۳۴ دقیقه<wbr><i>روایت انگلیسی</i></small></span>
+<div class="film-link">
+<a id="documentary" lang="fa" dir="rtl" href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" target="_blank" rel="noopener">
+<span>تماشای مستند<small>۳۴ دقیقه<wbr><i>با زیرنویس فارسی</i></small></span>
 <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 14.7v18.6a1 1 0 0 0 1.52.85l14-9.3a1 1 0 0 0 0-1.7l-14-9.3a1 1 0 0 0-1.52.85Z"/></svg>
-<span dir="ltr" lang="en">Watch the documentary<small>34 min<wbr><i>English narration</i></small></span>
 </a>
+<a id="documentary-en" lang="en" dir="ltr" href="https://www.youtube.com/watch?v=i_hnXDsEF7Y" target="_blank" rel="noopener">Watch the documentary<small>34 min<wbr><i>English narration</i></small></a>
+</div>
 </div></header>
 <nav aria-label="ابزارهای آلبوم"><div class="wrap tools">
 <div class="options">
@@ -1502,21 +1504,24 @@ $('#gallery').onclick=()=>{
  }
  gallery.showModal()
 }
-const filmPlayer=$('#film-player'), filmLink=$('#documentary')
+const filmPlayer=$('#film-player'), filmLinks=$$('.film-link a')
 if(/^https?:$/.test(location.protocol)&&typeof filmPlayer.showModal==='function'){
- filmLink.setAttribute('aria-haspopup','dialog')
- filmLink.setAttribute('aria-controls','film-player')
- filmLink.onclick=event=>{
-  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
-  event.preventDefault()
-  const frame=document.createElement('iframe')
-  frame.title='آلبوم باباعلی / Baba Ali’s Album — English narration'
-  frame.referrerPolicy='strict-origin-when-cross-origin'
-  frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'
-  frame.allowFullscreen=true
-  frame.src='https://www.youtube-nocookie.com/embed/i_hnXDsEF7Y?autoplay=1&playsinline=1&rel=0'
-  $('#film-screen').replaceChildren(frame)
-  filmPlayer.showModal()
+ for(const filmLink of filmLinks){
+  filmLink.setAttribute('aria-haspopup','dialog')
+  filmLink.setAttribute('aria-controls','film-player')
+  filmLink.onclick=event=>{
+   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+   event.preventDefault()
+   const frame=document.createElement('iframe')
+   frame.title=filmLink.lang==='fa'?'آلبوم باباعلی با زیرنویس فارسی':'Baba Ali’s Album — English narration'
+   frame.referrerPolicy='strict-origin-when-cross-origin'
+   frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'
+   frame.allowFullscreen=true
+   frame.src='https://www.youtube-nocookie.com/embed/i_hnXDsEF7Y?autoplay=1&playsinline=1&rel=0'
+    +(filmLink.lang==='fa'?'&cc_lang_pref=fa&cc_load_policy=1':'&cc_lang_pref=en')
+   $('#film-screen').replaceChildren(frame)
+   filmPlayer.showModal()
+  }
  }
  filmPlayer.querySelector('button').onclick=()=>filmPlayer.close()
  filmPlayer.onclose=()=>$('#film-screen').replaceChildren()
