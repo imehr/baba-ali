@@ -1505,6 +1505,34 @@ $('#gallery').onclick=()=>{
  gallery.showModal()
 }
 const filmPlayer=$('#film-player'), filmLinks=$$('.film-link a')
+// YouTube may prefer a previously chosen track over the language in the URL.
+// Set the starting language once, then leave the viewer's controls alone.
+let filmAPI, activeFilm
+function setInitialTrack(frame,lang){
+ if(!window.YT?.Player&&!filmAPI){
+  filmAPI=new Promise(resolve=>{
+   window.onYouTubeIframeAPIReady=resolve
+   const script=document.createElement('script')
+   script.src='https://www.youtube.com/iframe_api'
+   script.onerror=()=>{filmAPI=null;resolve()}
+   document.head.append(script)
+  })
+ }
+ Promise.resolve(filmAPI).then(()=>{
+  if(!frame.isConnected||!window.YT?.Player)return
+  let initialized=false
+  function start({target}){
+   if(initialized||!frame.isConnected||!target.getOptions?.().includes('captions'))return
+   const track=target.getOption('captions','track')
+   if(!track?.languageCode&&lang!=='fa')return
+   initialized=true
+   if(track?.languageCode!==lang)target.setOption('captions','track',{languageCode:lang})
+  }
+  activeFilm=new YT.Player(frame,{events:{onReady:start,onApiChange:start,onStateChange:e=>{
+   if(e.data===YT.PlayerState.PLAYING)start(e)
+  }}})
+ })
+}
 if(/^https?:$/.test(location.protocol)&&typeof filmPlayer.showModal==='function'){
  for(const filmLink of filmLinks){
   filmLink.setAttribute('aria-haspopup','dialog')
@@ -1517,14 +1545,19 @@ if(/^https?:$/.test(location.protocol)&&typeof filmPlayer.showModal==='function'
    frame.referrerPolicy='strict-origin-when-cross-origin'
    frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'
    frame.allowFullscreen=true
-   frame.src='https://www.youtube-nocookie.com/embed/i_hnXDsEF7Y?autoplay=1&playsinline=1&rel=0'
-    +(filmLink.lang==='fa'?'&cc_lang_pref=fa&cc_load_policy=1':'&cc_lang_pref=en')
+   frame.src='https://www.youtube-nocookie.com/embed/i_hnXDsEF7Y?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin)
+    +(filmLink.lang==='fa'?'&hl=fa&cc_lang_pref=fa&cc_load_policy=1':'&cc_lang_pref=en')
    $('#film-screen').replaceChildren(frame)
    filmPlayer.showModal()
+   setInitialTrack(frame,filmLink.lang)
   }
  }
  filmPlayer.querySelector('button').onclick=()=>filmPlayer.close()
- filmPlayer.onclose=()=>$('#film-screen').replaceChildren()
+ filmPlayer.onclose=()=>{
+  activeFilm?.destroy()
+  activeFilm=null
+  $('#film-screen').replaceChildren()
+ }
 }
 for(const box of [gallery,help,filmPlayer])box.onclick=e=>{
  if(e.target!==box)return
